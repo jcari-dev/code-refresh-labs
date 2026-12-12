@@ -1,0 +1,13 @@
+{
+  "title": "Last item",
+  "mode": "write",
+  "prompt": "Return the last item of the list. The list always has at least one item.",
+  "fn": "return_last_element",
+  "tests": [
+    {"args":[[2,7,11,15]],"expected":15},
+    {"args":[[3,2,4]],"expected":4},
+    {"args":[[3,0]],"expected":0},
+    {"args":[[1]],"expected":1},
+    {"args":[[-6]],"expected":-6}
+  ]
+}

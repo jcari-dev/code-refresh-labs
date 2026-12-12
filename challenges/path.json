@@ -1,0 +1,86 @@
+[
+  {
+    "id": "first-steps",
+    "title": "First steps",
+    "teach": "A function takes input, does one thing, and returns a result. Every challenge here gives you the function's name and its inputs; you fill in the middle. Start with one-liners: most languages already have a built-in tool for these.",
+    "challenges": ["join-two-strings", "return-string-uppercase", "reverse-string", "return-last-element", "return-list-reversed", "fix-greeting-spacing", "predict-string-slicing"]
+  },
+  {
+    "id": "loops",
+    "title": "Loops and counting",
+    "teach": "A loop visits items one at a time. Keep a variable outside the loop (a counter, a total, the best so far) and update it on each pass. This one idea, an accumulator, solves a surprising number of problems.",
+    "challenges": ["count-vowels", "find-occurrences-of-x", "return-ascii-sum", "sum-multiples", "return-absolute-value-of-list-sum", "return-digits-sum", "sum-two-lists", "find-minimum-and-maximum-value-in-list", "fix-loop-skips-last", "predict-loop-total"]
+  },
+  {
+    "id": "building-strings",
+    "title": "Building new strings",
+    "teach": "Strings can't be changed in place: every edit makes a new string. The usual move is to walk the characters, keep the ones you want (changed or not), and join them at the end. Building a list and joining once is faster than adding to a string over and over.",
+    "challenges": ["remove-all-digits", "remove-all-whitespace", "remove-all-alphanumerics", "remove-all-non-alphanumerics", "replace-x-with-y", "capitalize-string", "altering-case", "compress-repeated-letters", "sort-characters-by-their-ascii-values", "return-ascii-string-value", "string-to-binary", "replace-diacritics", "fix-string-not-changed", "fix-bug-in-helper-file", "predict-remove-digits", "predict-remove-letters"]
+  },
+  {
+    "id": "lists",
+    "title": "Working with lists",
+    "teach": "A list keeps items in order, and each item has a position called an index, starting at 0. Most list problems are about walking positions carefully: where you start, where you stop, and what happens at the edges, like an empty list or a list of one.",
+    "challenges": ["sort-list-ascending", "merge-two-lists", "zip-two-lists", "remove-index-value-from-list", "split-list-in-half-i", "split-list-in-half-ii", "check-if-list-is-sorted", "check-if-list-is-sorted-ii", "fix-list-changed-while-looping", "predict-rotate-list", "predict-shared-list"]
+  },
+  {
+    "id": "numbers",
+    "title": "Number basics",
+    "teach": "Numbers hide a few traps: whole-number division versus decimal division, rounding, and negative inputs. The remainder operator (% in most languages) tells you whether one number divides another, which is the heart of divisors and primes.",
+    "challenges": ["return-square-root", "return-string-sum", "return-list-of-divisors", "is-prime", "power", "fix-average-rounding", "predict-true-as-number"]
+  },
+  {
+    "id": "hash-maps",
+    "title": "Counting with dictionaries",
+    "teach": "A dictionary (also called a map or hash map) stores key and value pairs and finds any key almost instantly. Use one to count things, to remember what you have already seen, or to look up a partner value in one pass instead of comparing every pair.",
+    "challenges": ["remove-duplicates-preserve-order", "count-occurrences", "return-most-frequent-element", "first-unique-character", "same-letters-check", "group-words-by-length", "pair-adds-to-target", "fix-counting-missing-key", "predict-dict-overwrite"]
+  },
+  {
+    "id": "two-pointers",
+    "title": "Two pointers",
+    "teach": "Keep two positions in the list and move them toward each other, or move both forward at different speeds. On sorted data this turns a check of every pair into a single pass: if the sum is too small, move the left pointer up; too big, move the right pointer down.",
+    "challenges": ["is-palindrome", "merge-two-lists-ii", "pair-sum-in-sorted-list", "squares-in-order", "fix-pointers-move-wrong-way"]
+  },
+  {
+    "id": "sliding-window",
+    "title": "Sliding window",
+    "teach": "A window is a stretch of neighbouring items. Instead of re-adding the whole stretch at every step, slide it: add the item that enters on the right and remove the one that leaves on the left. Fixed windows keep a set size; flexible windows grow until a rule breaks, then shrink from the left.",
+    "challenges": ["best-sum-of-k-in-a-row", "averages-of-k-in-a-row", "longest-stretch-without-repeats", "shortest-stretch-reaching-total", "fix-window-misses-last"]
+  },
+  {
+    "id": "prefix-sums",
+    "title": "Running totals",
+    "teach": "A running total (prefix sum) list stores the sum of everything up to each position. Once you have it, the sum of any stretch is one subtraction: total up to the end, minus total before the start. Build once, answer many questions fast.",
+    "challenges": ["running-total", "sum-between-positions", "balance-point", "fix-range-sum-off-by-one"]
+  },
+  {
+    "id": "stacks",
+    "title": "Stacks",
+    "teach": "A stack is a pile: you add to the top and take from the top, so the last thing in is the first thing out. It fits anything that nests or can be undone, such as brackets, the back button, or undo.",
+    "challenges": ["brackets-balanced", "typing-with-backspace", "next-bigger-number", "fix-stack-empty-check"]
+  },
+  {
+    "id": "binary-search",
+    "title": "Binary search",
+    "teach": "On sorted data, look at the middle: if it's too small the answer is to the right, otherwise to the left. Each look halves what's left, so a million items take about twenty looks. Most bugs live in the boundaries, so be exact about whether each end is included.",
+    "challenges": ["find-in-sorted-list", "first-position-at-least", "whole-number-square-root", "fix-search-misses-edge"]
+  },
+  {
+    "id": "recursion",
+    "title": "Recursion",
+    "teach": "A recursive function solves a problem by calling itself on a smaller piece of it. It needs a base case, the smallest input it answers directly, or it never stops. Trust that the smaller call works, and just combine its answer with the current step.",
+    "challenges": ["factorial-of-number", "fibonacci-nth", "flatten-nested-list", "fix-missing-base-case"]
+  },
+  {
+    "id": "sorting",
+    "title": "Sorting with a key",
+    "teach": "Sorting is often the first step that makes a problem easy. You can sort by any rule (length, a field, a tuple of rules) by giving the sort a key. Once ranges are sorted by their start, overlapping ones sit next to each other.",
+    "challenges": ["sort-words-by-length", "merge-overlapping-ranges", "fix-sort-returns-nothing"]
+  },
+  {
+    "id": "sql",
+    "title": "SQL basics",
+    "teach": "SQL asks a database for rows. SELECT picks columns, WHERE filters rows, ORDER BY sorts them, GROUP BY folds rows into groups you can count or add up, and JOIN lines up rows from two tables that share a value.",
+    "challenges": ["sql-pick-columns", "sql-filter-rows", "sql-sort-rows", "sql-count-per-group", "sql-join-two-tables", "fix-sql-null-compare", "fix-sql-join-missing-rows"]
+  }
+]

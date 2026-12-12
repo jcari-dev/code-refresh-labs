@@ -1,0 +1,12 @@
+{
+  "title": "Add only the big ones",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "The total only grows when a number is above 4, so 3 and 1 are skipped: 8 + 5 + 12 = 25.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["25", "29", "17", "12"], "answer": "25"},
+    "javascript": {"choices": ["25", "29", "17", "12"], "answer": "25"},
+    "typescript": {"choices": ["25", "29", "17", "12"], "answer": "25"}
+  }
+}

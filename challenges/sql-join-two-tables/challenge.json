@@ -1,0 +1,9 @@
+{
+  "title": "Put two tables side by side",
+  "mode": "write",
+  "prompt": "Return the customer's name and the item for every order, sorted by order id.",
+  "hint": "JOIN customers ON customers.id = orders.customer_id lines up each order with the customer who placed it.",
+  "tests": [
+    {"args":[],"expected":[["Lena","desk lamp"],["Raj","mug"],["Lena","notebook"],["Sofia","backpack"],["Raj","pen set"],["Tariq","mug"]]}
+  ]
+}

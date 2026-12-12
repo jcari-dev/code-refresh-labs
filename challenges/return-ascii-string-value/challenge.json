@@ -1,0 +1,13 @@
+{
+  "title": "Turn letters into codes",
+  "mode": "write",
+  "prompt": "Replace each character with its character code in decimal and join the codes with nothing between them, so \"ab\" becomes \"9798\". An empty string stays empty.",
+  "fn": "return_ascii_string_value",
+  "tests": [
+    {"args":["aaa"],"expected":"979797"},
+    {"args":["c b a"],"expected":"9932983297"},
+    {"args":["aaAa"],"expected":"97976597"},
+    {"args":[""],"expected":""},
+    {"args":[" \n"],"expected":"3210"}
+  ]
+}

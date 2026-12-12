@@ -1,0 +1,15 @@
+{
+  "title": "Longest stretch with no repeated character",
+  "mode": "write",
+  "prompt": "Return the length of the longest run of neighbouring characters in the string where no character appears twice.",
+  "fn": "longest_without_repeats",
+  "hint": "Grow the window on the right. When the new character is already inside it, move the left edge past the earlier copy.",
+  "tests": [
+    {"args":["abcadef"],"expected":6},
+    {"args":["hello world"],"expected":6},
+    {"args":["abba"],"expected":2},
+    {"args":["zzzz"],"expected":1},
+    {"args":["x"],"expected":1},
+    {"args":[""],"expected":0}
+  ]
+}

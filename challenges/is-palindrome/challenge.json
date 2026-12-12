@@ -1,0 +1,14 @@
+{
+  "title": "Same forwards and backwards",
+  "mode": "write",
+  "prompt": "Return whether the string reads the same forwards and backwards, comparing characters exactly, so case matters. An empty string counts as a palindrome.",
+  "fn": "is_palindrome",
+  "tests": [
+    {"args":[""],"expected":true},
+    {"args":["a"],"expected":true},
+    {"args":["racecar"],"expected":true},
+    {"args":["abba"],"expected":true},
+    {"args":["hello"],"expected":false},
+    {"args":["Abba"],"expected":false}
+  ]
+}

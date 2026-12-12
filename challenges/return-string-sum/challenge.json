@@ -1,0 +1,14 @@
+{
+  "title": "Add numbers written as text",
+  "mode": "write",
+  "prompt": "Each string holds a whole number, possibly negative. Return their sum as a number.",
+  "fn": "return_string_sum",
+  "tests": [
+    {"args":["1","2"],"expected":3},
+    {"args":["10","20"],"expected":30},
+    {"args":["-100","200"],"expected":100},
+    {"args":["0","7"],"expected":7},
+    {"args":["0","0"],"expected":0},
+    {"args":["-5","-7"],"expected":-12}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Split a list in half",
+  "mode": "write",
+  "prompt": "Split the list into two halves and return them as [first, second]. When the length is odd, the second half gets the extra item.",
+  "fn": "split_list_in_half",
+  "tests": [
+    {"args":[[1,2,3,4]],"expected":[[1,2],[3,4]]},
+    {"args":[[1,2,3]],"expected":[[1],[2,3]]},
+    {"args":[[1]],"expected":[[],[1]]},
+    {"args":[[]],"expected":[[],[]]},
+    {"args":[[9,8,7,6,5]],"expected":[[9,8],[7,6,5]]}
+  ]
+}

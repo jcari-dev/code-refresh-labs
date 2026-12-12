@@ -1,0 +1,15 @@
+{
+  "title": "Average of every k neighbours",
+  "mode": "write",
+  "prompt": "For each stretch of k numbers in a row, from left to right, work out their average. Return the list of averages, each rounded to 2 decimal places.",
+  "fn": "averages_of_k",
+  "hint": "Keep one running total for the window and divide it by k each time it moves.",
+  "tests": [
+    {"args":[[1,2,3,4,5],2],"expected":[1.5,2.5,3.5,4.5]},
+    {"args":[[1,1,2,2],3],"expected":[1.33,1.67]},
+    {"args":[[10,20,30,40],3],"expected":[20,30]},
+    {"args":[[-1,-2,-4],2],"expected":[-1.5,-3]},
+    {"args":[[5],1],"expected":[5]},
+    {"args":[[1,2],3],"expected":[]}
+  ]
+}

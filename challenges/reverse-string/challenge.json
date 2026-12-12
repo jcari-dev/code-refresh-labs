@@ -1,0 +1,13 @@
+{
+  "title": "Reverse a string",
+  "mode": "write",
+  "prompt": "Return the string with its characters in reverse order. An empty string stays empty.",
+  "fn": "reverse_string",
+  "tests": [
+    {"args":[""],"expected":""},
+    {"args":["a"],"expected":"a"},
+    {"args":["abc"],"expected":"cba"},
+    {"args":["hello"],"expected":"olleh"},
+    {"args":["racecar"],"expected":"racecar"}
+  ]
+}

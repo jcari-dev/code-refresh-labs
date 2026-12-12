@@ -1,0 +1,13 @@
+{
+  "title": "Factorial",
+  "mode": "write",
+  "prompt": "Return the factorial of n, the product 1 * 2 * ... * n. The factorial of 0 is 1, and a negative n returns 0.",
+  "fn": "factorial",
+  "tests": [
+    {"args":[-5],"expected":0},
+    {"args":[0],"expected":1},
+    {"args":[1],"expected":1},
+    {"args":[5],"expected":120},
+    {"args":[7],"expected":5040}
+  ]
+}

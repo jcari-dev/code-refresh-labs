@@ -1,0 +1,15 @@
+{
+  "title": "Same letters, any order",
+  "mode": "write",
+  "prompt": "Return true if the two words use exactly the same letters the same number of times, in any order. Otherwise return false.",
+  "fn": "same_letters",
+  "hint": "Count the letters in each word, then compare the two counts.",
+  "tests": [
+    {"args":["listen","silent"],"expected":true},
+    {"args":["night","thing"],"expected":true},
+    {"args":["aab","abb"],"expected":false},
+    {"args":["abc","ab"],"expected":false},
+    {"args":["a","a"],"expected":true},
+    {"args":["",""],"expected":true}
+  ]
+}

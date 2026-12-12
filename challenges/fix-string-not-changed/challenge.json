@@ -1,0 +1,15 @@
+{
+  "title": "Make a title link-friendly",
+  "mode": "fix",
+  "prompt": "make_slug should lowercase a title and put a dash between its words, so \"My First Post\" becomes \"my-first-post\". The dashes never appear. Fix it.",
+  "fn": "make_slug",
+  "hint": "Look at the line that swaps spaces for dashes. Where does its result go?",
+  "lesson": "Replacing characters gives you a new string and leaves the old one as it was. The result was thrown away; it has to be saved back into the variable.",
+  "tests": [
+    {"args":["My First Post"],"expected":"my-first-post"},
+    {"args":["Hello World"],"expected":"hello-world"},
+    {"args":["python"],"expected":"python"},
+    {"args":[""],"expected":""},
+    {"args":["A B C"],"expected":"a-b-c"}
+  ]
+}

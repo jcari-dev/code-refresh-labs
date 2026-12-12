@@ -1,0 +1,16 @@
+{
+  "title": "Remove the negative numbers",
+  "mode": "fix",
+  "prompt": "remove_negatives should return the list with every negative number taken out, keeping the rest in order. When two negatives sit side by side, one of them survives. Fix it.",
+  "fn": "remove_negatives",
+  "hint": "Follow the loop by hand on [-1, -2, 3]. After the first removal, which item does it look at next?",
+  "lesson": "Removing an item shifts everything after it one place left, but the loop still moves on to the next position, so the neighbour that slid into the gap is never checked. Loop over a copy of the list, or walk it from the end, so removals don't move the items still to come.",
+  "tests": [
+    {"args":[[1,-2,3]],"expected":[1,3]},
+    {"args":[[-1,-2,3]],"expected":[3]},
+    {"args":[[]],"expected":[]},
+    {"args":[[-5]],"expected":[]},
+    {"args":[[4,-1,-1,5]],"expected":[4,5]},
+    {"args":[[2,4]],"expected":[2,4]}
+  ]
+}

@@ -1,0 +1,5 @@
+function sumBetween(nums, ranges) {
+  const totals = [0];
+  for (const n of nums) totals.push(totals[totals.length - 1] + n);
+  return ranges.map(([start, end]) => totals[end + 1] - totals[start]);
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Count rows in each group",
+  "mode": "write",
+  "prompt": "For each category, return the category and how many products it has, sorted by category from A to Z.",
+  "hint": "GROUP BY category folds the rows into one per category, and COUNT(*) counts the rows in each.",
+  "tests": [
+    {"args":[],"expected":[["drinks",3],["fruit",2],["snacks",1],["vegetables",2]]}
+  ]
+}

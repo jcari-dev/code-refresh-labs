@@ -1,0 +1,14 @@
+{
+  "title": "Add up character codes",
+  "mode": "write",
+  "prompt": "Return the sum of the character codes of every character in the string, spaces and newlines included. An empty string sums to 0.",
+  "fn": "return_ascii_sum",
+  "tests": [
+    {"args":["a b"],"expected":227},
+    {"args":["123"],"expected":150},
+    {"args":["AaZ"],"expected":252},
+    {"args":["!@#"],"expected":132},
+    {"args":["A\n"],"expected":75},
+    {"args":[""],"expected":0}
+  ]
+}

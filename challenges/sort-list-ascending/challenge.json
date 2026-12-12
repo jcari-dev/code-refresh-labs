@@ -1,0 +1,13 @@
+{
+  "title": "Sort a list",
+  "mode": "write",
+  "prompt": "Return a new list with the numbers sorted from smallest to largest. An empty list returns an empty list.",
+  "fn": "sort_list_ascending",
+  "tests": [
+    {"args":[[3,2,1]],"expected":[1,2,3]},
+    {"args":[[3,2,2]],"expected":[2,2,3]},
+    {"args":[[-1,-3,2]],"expected":[-3,-1,2]},
+    {"args":[[1,2,3]],"expected":[1,2,3]},
+    {"args":[[]],"expected":[]}
+  ]
+}

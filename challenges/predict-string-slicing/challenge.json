@@ -1,0 +1,12 @@
+{
+  "title": "Cut a piece out of a word",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "Positions start at 0, and a slice stops just before its end position. Slicing from 1 to 4 takes positions 1, 2 and 3 of \"rocket\": o, c and k.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["roc", "ock", "ocke", "cke"], "answer": "ock"},
+    "javascript": {"choices": ["roc", "ock", "ocke", "cke"], "answer": "ock"},
+    "typescript": {"choices": ["roc", "ock", "ocke", "cke"], "answer": "ock"}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "Is it sorted?",
+  "mode": "write",
+  "prompt": "Return whether the list is in ascending order, with equal neighbours allowed. An empty list and a one-item list count as sorted.",
+  "fn": "check_if_list_is_sorted",
+  "tests": [
+    {"args":[[]],"expected":true},
+    {"args":[[5]],"expected":true},
+    {"args":[[1,1,1,1,1]],"expected":true},
+    {"args":[[-5,-2,0,0,3]],"expected":true},
+    {"args":[[1,3,2,4]],"expected":false},
+    {"args":[[3,2,1]],"expected":false}
+  ]
+}

@@ -1,30 +1,40 @@
-name: "Add warm-up"
-description: "Submit a new warm-up."
-title: "[Warmup] "
-labels: ["warmup"]
+name: "Suggest a challenge"
+description: "Suggest a new five-minute challenge."
+title: "[Challenge] "
+labels: ["challenge"]
 assignees:
   - jcari-dev
 
 body:
-  - type: dropdown
-    id: category
+  - type: markdown
     attributes:
-      label: Category
-      description: "Choose one."
+      value: |
+        Write the idea in your own words; please don't copy problems from other practice sites.
+        The format is described in `challenges/README.md`.
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Kind
       options:
-        - strings
-        - math
-        - lists-arrays
-        - dicts-maps
-        - code-reading
+        - Write it
+        - Fix the bug
+        - Predict the output
+    validations:
+      required: true
+
+  - type: input
+    id: unit
+    attributes:
+      label: Where it fits
+      description: "Which step of the path, e.g. Sliding window, SQL basics."
     validations:
       required: true
 
   - type: textarea
     id: prompt
     attributes:
-      label: Prompt
-      description: "Describe the warm-up."
-      placeholder: "Write a function that..."
+      label: The idea
+      description: "What the code should do, or what the bug is. A test case or two helps."
     validations:
       required: true

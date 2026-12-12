@@ -1,0 +1,15 @@
+{
+  "title": "Brackets that match",
+  "mode": "write",
+  "prompt": "The string holds only the characters ( ) [ ] { }. Return true if every opening bracket is closed by the same kind, in the right order, and nothing is left open.",
+  "fn": "brackets_balanced",
+  "hint": "Push each opening bracket onto a stack. A closing bracket must match the one on top.",
+  "tests": [
+    {"args":["([]{})"],"expected":true},
+    {"args":[""],"expected":true},
+    {"args":["(]"],"expected":false},
+    {"args":["(()"],"expected":false},
+    {"args":["([)]"],"expected":false},
+    {"args":["}"],"expected":false}
+  ]
+}

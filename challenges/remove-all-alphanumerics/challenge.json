@@ -1,0 +1,14 @@
+{
+  "title": "Keep only symbols",
+  "mode": "write",
+  "prompt": "Return the string with every letter and digit removed, keeping symbols and spaces. An empty string stays empty.",
+  "fn": "remove_all_alphanumerics",
+  "tests": [
+    {"args":["a-!3@"],"expected":"-!@"},
+    {"args":["@'3/"],"expected":"@'/"},
+    {"args":["~!@#$%^&*()-_+"],"expected":"~!@#$%^&*()-_+"},
+    {"args":["Zz1"],"expected":""},
+    {"args":["!@ 3-"],"expected":"!@ -"},
+    {"args":[""],"expected":""}
+  ]
+}

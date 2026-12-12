@@ -1,0 +1,13 @@
+{
+  "title": "Split a list in half, share the middle",
+  "mode": "write",
+  "prompt": "Split the list into two halves and return them as [first, second]. When the length is odd, cut the middle value in two: one half ends the first list and the other starts the second, so [1, 3, 2] becomes [[1, 1.5], [1.5, 2]].",
+  "fn": "split_list_in_half_interpolated",
+  "tests": [
+    {"args":[[1,3,2]],"expected":[[1,1.5],[1.5,2]]},
+    {"args":[[5]],"expected":[[2.5],[2.5]]},
+    {"args":[[1,2,3,4]],"expected":[[1,2],[3,4]]},
+    {"args":[[]],"expected":[[],[]]},
+    {"args":[[-1,3,-1]],"expected":[[-1,1.5],[1.5,-1]]}
+  ]
+}

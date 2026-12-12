@@ -1,0 +1,13 @@
+{
+  "title": "Remove repeats, keep order",
+  "mode": "write",
+  "prompt": "Return the list without repeated values, keeping the first time each value appears, in the original order. An empty list returns an empty list.",
+  "fn": "remove_duplicates_preserve_order",
+  "tests": [
+    {"args":[[]],"expected":[]},
+    {"args":[[1,1,1]],"expected":[1]},
+    {"args":[[1,2,2,3,1]],"expected":[1,2,3]},
+    {"args":[[5,4,5,4,3,2,2,1]],"expected":[5,4,3,2,1]},
+    {"args":[[0,-1,0,-1,2]],"expected":[0,-1,2]}
+  ]
+}

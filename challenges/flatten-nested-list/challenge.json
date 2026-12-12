@@ -1,0 +1,15 @@
+{
+  "title": "Flatten nested lists",
+  "mode": "write",
+  "prompt": "The list holds numbers and other lists, nested to any depth. Return one flat list of all the numbers, in the order they appear.",
+  "fn": "flatten",
+  "hint": "If an item is a list, flatten it with the same function and add its numbers; otherwise add the item itself.",
+  "tests": [
+    {"args":[[1,[2,3],[[4]],5]],"expected":[1,2,3,4,5]},
+    {"args":[[[[[7]]]]],"expected":[7]},
+    {"args":[[-1,[0,[-2]]]],"expected":[-1,0,-2]},
+    {"args":[[[],[[]]]],"expected":[]},
+    {"args":[[6]],"expected":[6]},
+    {"args":[[]],"expected":[]}
+  ]
+}

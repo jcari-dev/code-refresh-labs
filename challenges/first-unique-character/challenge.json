@@ -1,0 +1,15 @@
+{
+  "title": "First letter that appears once",
+  "mode": "write",
+  "prompt": "Return the first character in the string that appears only once in the whole string. Upper and lower case count as different characters. If every character repeats, return an empty string.",
+  "fn": "first_unique_character",
+  "hint": "Count every character first, then walk the string again in order.",
+  "tests": [
+    {"args":["swiss"],"expected":"w"},
+    {"args":["abcab"],"expected":"c"},
+    {"args":["aabb"],"expected":""},
+    {"args":["z"],"expected":"z"},
+    {"args":[""],"expected":""},
+    {"args":["Aa"],"expected":"A"}
+  ]
+}

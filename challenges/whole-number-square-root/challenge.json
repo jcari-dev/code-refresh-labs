@@ -1,0 +1,15 @@
+{
+  "title": "Whole-number square root",
+  "mode": "write",
+  "prompt": "Given a whole number n (0 or more), return the largest whole number whose square is at most n. Find it with binary search instead of a built-in square root.",
+  "fn": "whole_sqrt",
+  "hint": "The answer lies between 0 and n. Square the middle guess: too big means search lower, otherwise remember it and search higher.",
+  "tests": [
+    {"args":[0],"expected":0},
+    {"args":[1],"expected":1},
+    {"args":[8],"expected":2},
+    {"args":[9],"expected":3},
+    {"args":[15],"expected":3},
+    {"args":[1000000],"expected":1000}
+  ]
+}

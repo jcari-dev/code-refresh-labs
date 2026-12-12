@@ -1,0 +1,13 @@
+{
+  "title": "Alternate upper and lower case",
+  "mode": "write",
+  "prompt": "Return the string with its characters alternating between uppercase and lowercase, starting with uppercase. An empty string stays empty.",
+  "fn": "altering_case",
+  "tests": [
+    {"args":[""],"expected":""},
+    {"args":["a"],"expected":"A"},
+    {"args":["hello"],"expected":"HeLlO"},
+    {"args":["world"],"expected":"WoRlD"},
+    {"args":["code"],"expected":"CoDe"}
+  ]
+}

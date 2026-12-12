@@ -1,0 +1,14 @@
+{
+  "title": "Size of a list's total",
+  "mode": "write",
+  "prompt": "Add up the numbers in the list and return the total without its sign, so -10 becomes 10. An empty list sums to 0.",
+  "fn": "absolute_value_of_list_sum",
+  "tests": [
+    {"args":[[1,-2,3]],"expected":2},
+    {"args":[[-5,-5]],"expected":10},
+    {"args":[[10,-3,-4]],"expected":3},
+    {"args":[[0,0,0]],"expected":0},
+    {"args":[[7]],"expected":7},
+    {"args":[[]],"expected":0}
+  ]
+}

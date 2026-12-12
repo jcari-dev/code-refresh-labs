@@ -1,0 +1,12 @@
+{
+  "title": "Strip out the digits",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "\\d matches any single digit, and replacing each match with an empty string deletes it, so only the letters are left, in their order. In JavaScript the g flag makes replace act on every match, not just the first.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["abcd", "1234", "ab2cd34", "ab12cd34"], "answer": "abcd"},
+    "javascript": {"choices": ["abcd", "1234", "ab2cd34", "ab12cd34"], "answer": "abcd"},
+    "typescript": {"choices": ["abcd", "1234", "ab2cd34", "ab12cd34"], "answer": "abcd"}
+  }
+}

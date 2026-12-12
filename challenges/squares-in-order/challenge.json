@@ -1,0 +1,15 @@
+{
+  "title": "Square a sorted list, keep it sorted",
+  "mode": "write",
+  "prompt": "The list is sorted from smallest to largest and may include negative numbers. Return the square of every number, sorted from smallest to largest. Try it without calling sort.",
+  "fn": "squares_in_order",
+  "hint": "The biggest square is always at one of the two ends. Compare the ends and fill the result from the back.",
+  "tests": [
+    {"args":[[-6,-2,0,1,5]],"expected":[0,1,4,25,36]},
+    {"args":[[-3,-2,-1]],"expected":[1,4,9]},
+    {"args":[[1,2,3]],"expected":[1,4,9]},
+    {"args":[[-2,-2,2]],"expected":[4,4,4]},
+    {"args":[[2]],"expected":[4]},
+    {"args":[[]],"expected":[]}
+  ]
+}

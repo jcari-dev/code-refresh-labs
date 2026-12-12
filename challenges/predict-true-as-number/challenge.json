@@ -1,0 +1,12 @@
+{
+  "title": "True and false as numbers",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "Turned into a number, true becomes 1 and false becomes 0. That is why adding up a list of true and false values counts how many are true.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["[1, 0]", "[0, 1]", "[True, False]", "[1, 1]"], "answer": "[1, 0]"},
+    "javascript": {"choices": ["[1, 0]", "[0, 1]", "[true, false]", "[1, 1]"], "answer": "[1, 0]"},
+    "typescript": {"choices": ["[1, 0]", "[0, 1]", "[true, false]", "[1, 1]"], "answer": "[1, 0]"}
+  }
+}

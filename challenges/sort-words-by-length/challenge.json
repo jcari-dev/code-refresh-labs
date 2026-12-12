@@ -1,0 +1,14 @@
+{
+  "title": "Shortest words first",
+  "mode": "write",
+  "prompt": "Return the words sorted from shortest to longest. Words of the same length keep the order they had.",
+  "fn": "sort_by_length",
+  "hint": "Sort with the word's length as the key. The built-in sort keeps ties in their original order.",
+  "tests": [
+    {"args":[["pear","fig","banana"]],"expected":["fig","pear","banana"]},
+    {"args":[["bb","a","cc","d"]],"expected":["a","d","bb","cc"]},
+    {"args":[["tea","ant","be"]],"expected":["be","tea","ant"]},
+    {"args":[["one"]],"expected":["one"]},
+    {"args":[[]],"expected":[]}
+  ]
+}

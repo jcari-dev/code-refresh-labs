@@ -1,0 +1,13 @@
+{
+  "title": "Capitalize each word",
+  "mode": "write",
+  "prompt": "Return the string with the first character of each word capitalized.",
+  "fn": "capitalize_string",
+  "tests": [
+    {"args":["aaaa"],"expected":"Aaaa"},
+    {"args":["hello"],"expected":"Hello"},
+    {"args":["x"],"expected":"X"},
+    {"args":[""],"expected":""},
+    {"args":["maccha latte"],"expected":"Maccha Latte"}
+  ]
+}

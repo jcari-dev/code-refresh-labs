@@ -1,0 +1,13 @@
+{
+  "title": "Take turns from two lists",
+  "mode": "write",
+  "prompt": "Return a new list that takes items from the two lists in turn, first from a, then from b, and stops as soon as either list runs out.",
+  "fn": "zip_two_lists",
+  "tests": [
+    {"args":[[1,2,3],["a","b"]],"expected":[1,"a",2,"b"]},
+    {"args":[[1],["x","y","z"]],"expected":[1,"x"]},
+    {"args":[[],[1,2]],"expected":[]},
+    {"args":[[true,false],[0]],"expected":[true,0]},
+    {"args":[["a","b","c"],["d","e"]],"expected":["a","d","b","e"]}
+  ]
+}

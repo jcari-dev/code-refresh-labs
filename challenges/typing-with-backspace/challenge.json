@@ -1,0 +1,15 @@
+{
+  "title": "Typing with backspace",
+  "mode": "write",
+  "prompt": "Each '#' in the text works like a backspace: it erases the character typed just before it, if there is one. Return the text that is left.",
+  "fn": "apply_backspaces",
+  "hint": "Keep the typed characters on a stack. A '#' pops the last one off, if any.",
+  "tests": [
+    {"args":["ab#c"],"expected":"ac"},
+    {"args":["abc##"],"expected":"a"},
+    {"args":["#a"],"expected":"a"},
+    {"args":["a#b#c#"],"expected":""},
+    {"args":["x"],"expected":"x"},
+    {"args":[""],"expected":""}
+  ]
+}

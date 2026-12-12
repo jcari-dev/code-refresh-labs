@@ -1,0 +1,12 @@
+{
+  "title": "Same key, new value",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "A key can only appear once. Assigning to a key that already exists replaces its value, and the key keeps its original place in the order.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["{'ana': 7, 'ben': 5}", "{'ana': 3, 'ben': 5}", "{'ben': 5, 'ana': 7}", "{'ana': 3, 'ben': 5, 'ana': 7}"], "answer": "{'ana': 7, 'ben': 5}"},
+    "javascript": {"choices": ["{ ana: 7, ben: 5 }", "{ ana: 3, ben: 5 }", "{ ben: 5, ana: 7 }", "{ ana: 3, ben: 5, ana: 7 }"], "answer": "{ ana: 7, ben: 5 }"},
+    "typescript": {"choices": ["{ ana: 7, ben: 5 }", "{ ana: 3, ben: 5 }", "{ ben: 5, ana: 7 }", "{ ana: 3, ben: 5, ana: 7 }"], "answer": "{ ana: 7, ben: 5 }"}
+  }
+}

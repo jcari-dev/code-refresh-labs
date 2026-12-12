@@ -1,0 +1,14 @@
+{
+  "title": "Join two strings",
+  "mode": "write",
+  "prompt": "Return the first string followed by the second, with nothing added between them. Either string may be empty.",
+  "fn": "join_two_strings",
+  "tests": [
+    {"args":["aaaa","bbbb"],"expected":"aaaabbbb"},
+    {"args":[" abc","def"],"expected":" abcdef"},
+    {"args":["a 8","9"],"expected":"a 89"},
+    {"args":["","xyz"],"expected":"xyz"},
+    {"args":["12 3","4 56"],"expected":"12 34 56"},
+    {"args":["abc",""],"expected":"abc"}
+  ]
+}

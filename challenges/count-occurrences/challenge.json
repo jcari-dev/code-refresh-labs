@@ -1,0 +1,13 @@
+{
+  "title": "Count each value",
+  "mode": "write",
+  "prompt": "Given a list of integers sorted in ascending order, return a [value, count] pair for each distinct value, in order. An empty list returns an empty list.",
+  "fn": "count_occurrences",
+  "tests": [
+    {"args":[[]],"expected":[]},
+    {"args":[[1]],"expected":[[1,1]]},
+    {"args":[[1,1,1]],"expected":[[1,3]]},
+    {"args":[[1,2,2,3]],"expected":[[1,1],[2,2],[3,1]]},
+    {"args":[[0,0,1,1,1,2]],"expected":[[0,2],[1,3],[2,1]]}
+  ]
+}

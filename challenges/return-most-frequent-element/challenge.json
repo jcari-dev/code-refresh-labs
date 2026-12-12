@@ -1,0 +1,14 @@
+{
+  "title": "Most common item",
+  "mode": "write",
+  "prompt": "Return the value that appears most often in the list, which always has at least one item. On a tie, return the tied value that appears first.",
+  "fn": "return_most_frequent_element",
+  "tests": [
+    {"args":[[1,1,2,2,2,3]],"expected":2},
+    {"args":[[1,1,1]],"expected":1},
+    {"args":[[3,0]],"expected":3},
+    {"args":[[1]],"expected":1},
+    {"args":[[2,1,1,2]],"expected":2},
+    {"args":[[-1,4,-1]],"expected":-1}
+  ]
+}

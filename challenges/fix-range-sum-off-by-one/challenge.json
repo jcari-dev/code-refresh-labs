@@ -1,0 +1,15 @@
+{
+  "title": "Range sums from running totals",
+  "mode": "fix",
+  "prompt": "range_sums should return the sum of nums from start to end, both included, for each [start, end] pair. The answers come out too small. Fix it.",
+  "fn": "range_sums",
+  "hint": "totals[i] is the sum of the first i numbers. Which entry holds everything before start?",
+  "lesson": "The code subtracted totals[start + 1], which also removes nums[start] from the answer. With a leading 0, totals[i] covers the first i numbers, so subtract totals[start] to remove only what comes before the range.",
+  "tests": [
+    {"args":[[1,2,3,4],[[1,2]]],"expected":[5]},
+    {"args":[[1,2,3,4],[[0,3],[3,3]]],"expected":[10,4]},
+    {"args":[[-2,4,-1],[[0,1],[1,2]]],"expected":[2,3]},
+    {"args":[[5],[[0,0]]],"expected":[5]},
+    {"args":[[1,2],[]],"expected":[]}
+  ]
+}

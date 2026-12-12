@@ -1,0 +1,13 @@
+{
+  "title": "Remove accents",
+  "mode": "write",
+  "prompt": "Return the string with accent marks removed from its letters, so \"é\" becomes \"e\" and \"ñ\" becomes \"n\". Everything else stays the same.",
+  "fn": "remove_diacritics",
+  "tests": [
+    {"args":[""],"expected":""},
+    {"args":["basic text"],"expected":"basic text"},
+    {"args":["happý smilé fríend"],"expected":"happy smile friend"},
+    {"args":["lôve jóy fäir pläy"],"expected":"love joy fair play"},
+    {"args":["áàâäãå ēéèêë īíìîï ōóòôö ūúùûü çñÿ"],"expected":"aaaaaa eeeee iiiii ooooo uuuuu cny"}
+  ]
+}

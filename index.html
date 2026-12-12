@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Refresh Labs · Five-minute coding warm-ups</title>
+    <meta name="description" content="Five-minute coding warm-ups in Python, JavaScript, TypeScript and SQL. Write a function, fix a bug, or predict the output, right in your browser. No sign-up." />
+    <meta name="theme-color" content="#121212" />
+    <link rel="icon" href="data:," />
+    <script>
+      // Applies a saved light theme before the first paint, so the page never flashes the wrong one. Dark is the default.
+      try {
+        if (localStorage.getItem("theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content = "#ffffff";
+        }
+      } catch {
+        // Storage can be blocked; the page then uses the dark default.
+      }
+    </script>
+    <script>
+      // Analytics loads a few seconds after the page, so it never slows the first paint.
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-C12TQ7E290");
+      addEventListener("load", () =>
+        setTimeout(() => {
+          const s = document.createElement("script");
+          s.src = "https://www.googletagmanager.com/gtag/js?id=G-C12TQ7E290";
+          document.head.append(s);
+        }, 3000),
+      );
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

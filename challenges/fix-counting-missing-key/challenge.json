@@ -1,0 +1,15 @@
+{
+  "title": "Count each letter",
+  "mode": "fix",
+  "prompt": "count_letters should return how many times each character appears in the text. It breaks on every character it hasn't seen before. Fix it.",
+  "fn": "count_letters",
+  "hint": "What is stored under a letter the very first time that letter shows up?",
+  "lesson": "The first time a character appears it isn't a key yet, so adding 1 to it fails: Python raises KeyError and JavaScript gives NaN. Start every new key at 0, for example with counts.get(ch, 0) or counts[ch] ?? 0.",
+  "tests": [
+    {"args":["banana"],"expected":{"b":1,"a":3,"n":2}},
+    {"args":["abc"],"expected":{"a":1,"b":1,"c":1}},
+    {"args":["aaa"],"expected":{"a":3}},
+    {"args":["a a"],"expected":{"a":2," ":1}},
+    {"args":[""],"expected":{}}
+  ]
+}

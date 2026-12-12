@@ -1,0 +1,461 @@
+[
+  {
+    "group": "Data structures",
+    "terms": [
+      {
+        "term": "Array / list",
+        "also": ["array", "list", "vector"],
+        "means": "An ordered row of items, where each item sits at a numbered position called an index. Indexes usually start at 0.",
+        "example": "scores = [90, 72, 85]; scores[0] is 90 and scores[2] is 85.",
+        "say": "Return a new list with the items in reverse order; don't change the input list.",
+        "unit": "lists"
+      },
+      {
+        "term": "Hash map",
+        "also": ["dictionary", "map", "object (JS)"],
+        "means": "A collection of key and value pairs that finds the value for any key almost instantly. Keys are unique.",
+        "example": "ages = {\"ana\": 31, \"ben\": 27}; ages[\"ben\"] gives 27.",
+        "say": "Count words with a hash map keyed by the lowercased word, in one pass.",
+        "unit": "hash-maps"
+      },
+      {
+        "term": "Set",
+        "means": "A collection that holds each value at most once and can tell you very quickly whether a value is in it. Most sets don't keep a reliable order.",
+        "example": "set([3, 1, 3, 2]) holds 1, 2 and 3, once each.",
+        "say": "Track the user IDs we've already emailed in a set, so the membership check stays fast as the list grows."
+      },
+      {
+        "term": "Stack",
+        "also": ["LIFO"],
+        "means": "A pile where you add to the top and take from the top, so the last item in is the first item out.",
+        "example": "Checking brackets: push each \"(\" and pop one for each \")\".",
+        "say": "Keep the undo history as a stack: each edit is pushed, and undo pops the most recent one.",
+        "unit": "stacks"
+      },
+      {
+        "term": "Queue",
+        "also": ["FIFO"],
+        "means": "A line where you add at the back and take from the front, so the first item in is the first item out.",
+        "example": "Print jobs are handled in the order they arrived.",
+        "say": "Process the upload jobs from a queue in arrival order, and use a deque so taking from the front isn't slow."
+      },
+      {
+        "term": "Tree",
+        "means": "Items arranged in levels, where each item (a node) has one parent and any number of children. The single top node is the root.",
+        "example": "A folder on disk with subfolders and files inside them.",
+        "say": "The menu config is a tree; write a function that walks it depth-first and returns every leaf label."
+      },
+      {
+        "term": "Graph",
+        "means": "A set of things (nodes) joined by connections (edges). Unlike a tree, connections can form loops, and a node can link to many others.",
+        "example": "Cities joined by roads, or people joined by \"follows\".",
+        "say": "Model the task dependencies as a directed graph and fail with a clear error if there is a cycle."
+      },
+      {
+        "term": "String",
+        "means": "A piece of text, stored as a sequence of characters. In many languages strings can't be changed; every edit makes a new one.",
+        "example": "\"hello\"[1] is \"e\"; \"hello\".upper() returns a new string \"HELLO\".",
+        "say": "Build the output as a list of pieces and join them once at the end, instead of adding to a string inside the loop.",
+        "unit": "building-strings"
+      },
+      {
+        "term": "Tuple",
+        "means": "A small, fixed-size group of values kept together, often of different kinds. In Python a tuple can't be changed after it's made.",
+        "example": "point = (3, 4); a function can return (min_value, max_value).",
+        "say": "Return a tuple of (smallest, largest) instead of two separate calls that each scan the list."
+      },
+      {
+        "term": "Linked list",
+        "means": "A chain of items where each one holds a value and a pointer to the next. Adding at the front is cheap; reaching the 100th item means walking 100 steps.",
+        "example": "node.value is 5 and node.next points to the node holding 8.",
+        "say": "Reverse this singly linked list in place by re-pointing each node's next, without building a new list."
+      }
+    ]
+  },
+  {
+    "group": "Patterns",
+    "terms": [
+      {
+        "term": "Accumulator",
+        "also": ["running total", "counter"],
+        "means": "A variable set up before a loop and updated on every pass, so it holds the answer when the loop ends.",
+        "example": "total = 0, then for each price: total += price.",
+        "say": "Use a single accumulator for the largest value seen so far, starting from the first item rather than from 0.",
+        "unit": "loops"
+      },
+      {
+        "term": "Two pointers",
+        "means": "Two positions that move through the same list, often from both ends toward the middle. On sorted data this replaces checking every pair with one pass.",
+        "example": "Palindrome check: compare s[left] and s[right], then move both inward.",
+        "say": "The list is sorted, so find the pair that adds to the target with two pointers from both ends, in O(n).",
+        "unit": "two-pointers"
+      },
+      {
+        "term": "Sliding window",
+        "means": "A stretch of neighbouring items that moves along the list. As it slides, you add the item entering and remove the item leaving, instead of recomputing the whole stretch.",
+        "example": "Best sum of 3 in a row: add the new right item, subtract the item that just fell off the left.",
+        "say": "Find the longest substring without repeated characters using a sliding window and a set of the characters inside it.",
+        "unit": "sliding-window"
+      },
+      {
+        "term": "Prefix sum",
+        "also": ["running total", "cumulative sum"],
+        "means": "A list where each position holds the total of everything up to that point. The sum of any stretch is then one subtraction.",
+        "example": "For [2, 4, 1] the prefix sums are [0, 2, 6, 7]; the sum of items 1 to 2 is 7 - 2 = 5.",
+        "say": "We answer thousands of range-total queries per request, so precompute a prefix sum array once and answer each in constant time.",
+        "unit": "prefix-sums"
+      },
+      {
+        "term": "Binary search",
+        "means": "Finding a value in sorted data by checking the middle and throwing away the half that can't contain it, again and again.",
+        "example": "Guessing a number from 1 to 100 by always guessing the middle takes at most 7 guesses.",
+        "say": "The timestamps are sorted; use binary search to find the first event at or after the given time.",
+        "unit": "binary-search"
+      },
+      {
+        "term": "Recursion",
+        "means": "A function that solves a problem by calling itself on a smaller piece of the same problem.",
+        "example": "factorial(n) returns n * factorial(n - 1).",
+        "say": "Write the folder size function recursively: a folder's size is its files plus the sizes of its subfolders.",
+        "unit": "recursion"
+      },
+      {
+        "term": "Base case",
+        "means": "The input small enough for a recursive function to answer directly, without calling itself. Without one, the recursion never stops.",
+        "example": "In factorial, if n <= 1: return 1.",
+        "say": "Add a base case for an empty list; right now the recursion crashes when it reaches one.",
+        "unit": "recursion"
+      },
+      {
+        "term": "Memoization",
+        "also": ["caching results"],
+        "means": "Saving the result of a function call for given inputs, so the same call later returns the saved answer instead of redoing the work.",
+        "example": "fib(40) done naively repeats the same calls millions of times; with a cache each fib(n) is computed once.",
+        "say": "Memoize the shipping-cost lookup by (region, weight band); it's pure and gets called with the same inputs constantly."
+      },
+      {
+        "term": "Greedy",
+        "means": "Making the choice that looks best right now at each step and never going back. It is fast, but only correct for some problems.",
+        "example": "Making change with the largest coin first works for 25, 10, 5, 1, but not for every coin set.",
+        "say": "Schedule the meetings greedily by earliest end time, and add a test showing why sorting by start time gives a worse result."
+      },
+      {
+        "term": "Brute force",
+        "means": "Trying every possibility and keeping the ones that work. Simple and reliable, but often too slow for large inputs.",
+        "example": "Checking every pair in a list to find two numbers that add to 10.",
+        "say": "Write the brute-force version first as a reference, then use it in a test to check the faster version on random inputs."
+      }
+    ]
+  },
+  {
+    "group": "Speed and size",
+    "terms": [
+      {
+        "term": "Big O",
+        "also": ["time complexity"],
+        "means": "A way to describe how the work grows as the input grows, ignoring small constant details. It answers: if the input doubles, what happens to the time?",
+        "example": "Scanning a list once is O(n); comparing every pair is O(n^2).",
+        "say": "This runs on lists of about a million rows; what's the Big O of your version, and can we get it to O(n log n) or better?"
+      },
+      {
+        "term": "Constant time",
+        "also": ["O(1)"],
+        "means": "The work takes about the same time no matter how big the input is.",
+        "example": "Reading list[5], or looking up a key in a hash map.",
+        "say": "The permission check runs on every request, so it needs to be constant time: look the role up in a dict, not a list."
+      },
+      {
+        "term": "Linear time",
+        "also": ["O(n)"],
+        "means": "The work grows in step with the input: twice the items, about twice the time.",
+        "example": "Finding the largest number by looking at each item once.",
+        "say": "Dedupe the list in linear time with a set, keeping the first occurrence of each item."
+      },
+      {
+        "term": "Quadratic time",
+        "also": ["O(n^2)"],
+        "means": "The work grows with the square of the input: twice the items, about four times the time. Usually a loop inside a loop.",
+        "example": "For each item, scanning the whole list again to look for its duplicate.",
+        "say": "This nested loop is quadratic and times out at 50,000 rows; replace the inner scan with a hash map lookup."
+      },
+      {
+        "term": "Log time",
+        "also": ["logarithmic", "O(log n)"],
+        "means": "The work grows very slowly because each step cuts the remaining problem in half. A million items take about 20 steps.",
+        "example": "Binary search on a sorted list.",
+        "say": "Lookups need to be log time, so keep the prices in a sorted list and use bisect instead of scanning."
+      },
+      {
+        "term": "Space complexity",
+        "also": ["memory use"],
+        "means": "How much extra memory an approach needs as the input grows, described with Big O like time is.",
+        "example": "Reversing a list in place uses O(1) extra space; building a reversed copy uses O(n).",
+        "say": "The log file is 20 GB, so keep space at O(1): stream it line by line instead of reading it all into a list."
+      },
+      {
+        "term": "Trade-off",
+        "means": "Gaining one thing by giving up another, such as speed for memory or simplicity for flexibility.",
+        "example": "A cache makes repeat lookups fast but uses memory and can serve stale data.",
+        "say": "Explain the trade-off between precomputing the totals at startup and computing them on demand, for 10,000 users."
+      }
+    ]
+  },
+  {
+    "group": "Shape of code",
+    "terms": [
+      {
+        "term": "Pure function",
+        "means": "A function whose result depends only on its inputs and which changes nothing outside itself. Same inputs, same output, every time.",
+        "example": "def add(a, b): return a + b is pure; a function that also writes to a log file is not.",
+        "say": "Keep the price calculation a pure function that takes the cart and returns the total, so it's easy to test."
+      },
+      {
+        "term": "Side effect",
+        "means": "Anything a function does besides returning a value: changing a variable outside it, writing a file, printing, or calling a network service.",
+        "example": "A function that sorts the caller's list instead of returning a sorted copy.",
+        "say": "Move the database write out of validate_order; validation should have no side effects."
+      },
+      {
+        "term": "Mutation and immutable",
+        "also": ["mutable", "immutable"],
+        "means": "Mutation is changing a value in place. An immutable value can't be changed; you make a new one instead.",
+        "example": "list.append(4) mutates the list; Python strings and tuples are immutable.",
+        "say": "Don't mutate the config dict passed in; return an updated copy so callers keep their original."
+      },
+      {
+        "term": "In place",
+        "means": "Changing the original data directly instead of building a new copy. It saves memory, but the caller's data changes too.",
+        "example": "nums.sort() sorts in place; sorted(nums) returns a new list.",
+        "say": "Remove the expired sessions in place, since the list is large, and note that in the docstring."
+      },
+      {
+        "term": "Return value vs print",
+        "means": "Returning hands a value back to the code that called the function. Printing only shows text on the screen; the caller gets nothing it can use.",
+        "example": "A function that prints 5 gives the caller None; one that returns 5 gives the caller 5.",
+        "say": "Make parse_header return the dict instead of printing it, so the caller can use the result."
+      },
+      {
+        "term": "Signature",
+        "means": "A function's name, its parameters and their types, and what it returns. It is the function's promise to callers.",
+        "example": "def find_user(email: str) -> User | None",
+        "say": "Keep the signature of load_report unchanged, since three services call it; only change the body."
+      },
+      {
+        "term": "Parameter vs argument",
+        "means": "A parameter is the name in the function definition. An argument is the actual value passed in when you call it.",
+        "example": "In def greet(name), name is a parameter; in greet(\"Ana\"), \"Ana\" is the argument.",
+        "say": "Add an optional timeout parameter with a default of 30 seconds, and pass 5 as the argument in the health check."
+      },
+      {
+        "term": "Scope",
+        "means": "The part of the code where a name (a variable or function) can be seen and used.",
+        "example": "A variable created inside a function can't be read outside it.",
+        "say": "The counter is defined inside the loop's scope, so it resets every pass; move it outside the loop."
+      },
+      {
+        "term": "Idempotent",
+        "means": "Doing the operation twice has the same effect as doing it once.",
+        "example": "Setting a status to \"paid\" is idempotent; adding 10 to a balance is not.",
+        "say": "Make the payment webhook handler idempotent by ignoring event IDs we've already processed, since the provider may retry."
+      },
+      {
+        "term": "Edge case",
+        "means": "An input at the boundary of what the code expects, where bugs tend to hide.",
+        "example": "An empty list, a list of one item, negative numbers, or a string with only spaces.",
+        "say": "List the edge cases you handled, and add tests for an empty input and for all items being equal."
+      },
+      {
+        "term": "Invariant",
+        "means": "A fact that must stay true at a certain point in the code, every time, such as on every pass of a loop.",
+        "example": "In binary search, if the target exists it is always between low and high.",
+        "say": "The invariant is that the cart total always equals the sum of its line items; add an assertion that checks it after each update."
+      },
+      {
+        "term": "Refactor",
+        "means": "Changing how code is organised without changing what it does.",
+        "example": "Splitting a 200-line function into three named helpers, with the same inputs and outputs.",
+        "say": "Refactor the export module to remove the duplicated CSV code, with no behaviour change; the existing tests must still pass."
+      }
+    ]
+  },
+  {
+    "group": "Bugs and testing",
+    "terms": [
+      {
+        "term": "Off-by-one",
+        "means": "A bug where a loop or index goes one step too far or stops one step short.",
+        "example": "for i in range(len(items) - 1) skips the last item.",
+        "say": "I think there's an off-by-one in the pagination: page 2 repeats the last row of page 1. Check the slice bounds."
+      },
+      {
+        "term": "Null / None / undefined",
+        "also": ["null", "None", "undefined", "nil"],
+        "means": "A special value meaning \"nothing here\". Using it as if it were a real value is one of the most common crashes.",
+        "example": "user = find_user(\"x\") returns None, then user.name crashes.",
+        "say": "find_user can return None when the email isn't found; handle that case and return a 404 instead of crashing."
+      },
+      {
+        "term": "Stack trace",
+        "also": ["traceback", "backtrace"],
+        "means": "The list of function calls that were active when an error happened, with file names and line numbers. Read it from the error line back to your own code.",
+        "example": "Traceback ... File \"cart.py\", line 42, in total ... KeyError: 'price'",
+        "say": "Here's the full stack trace from production; the error is in format_date but I think the bad value comes from the caller."
+      },
+      {
+        "term": "Exception",
+        "also": ["error", "throw / raise"],
+        "means": "A signal that something went wrong, which stops normal flow until some code catches and handles it.",
+        "example": "int(\"abc\") raises a ValueError.",
+        "say": "Catch only the ValueError from the number parsing and show a friendly message; let other exceptions propagate."
+      },
+      {
+        "term": "Assertion",
+        "also": ["assert"],
+        "means": "A line that checks something must be true and stops with an error if it isn't. Tests are built from them.",
+        "example": "assert total(cart) == 30",
+        "say": "Add an assertion that the list is sorted before the binary search runs, so a bad input fails loudly."
+      },
+      {
+        "term": "Test case",
+        "means": "One specific input together with the output you expect for it.",
+        "example": "count_vowels(\"hello\") should return 2.",
+        "say": "Write test cases for an empty string, all vowels, uppercase letters, and a string with no vowels."
+      },
+      {
+        "term": "Reproduce (repro)",
+        "also": ["repro", "steps to reproduce"],
+        "means": "Making a bug happen again on purpose, ideally with the smallest input that triggers it.",
+        "example": "\"Sign up with an email containing a plus sign, then log in: you get a 500.\"",
+        "say": "Before fixing it, write a failing test that reproduces the crash with the exact input from the bug report."
+      },
+      {
+        "term": "Regression",
+        "means": "Something that used to work and broke after a change.",
+        "example": "Search worked last week; after the new filter was added, results with accents no longer appear.",
+        "say": "This is a regression from yesterday's release; compare the two versions of normalize_query and add a test so it can't return."
+      },
+      {
+        "term": "Flaky test",
+        "means": "A test that sometimes passes and sometimes fails with no code change, usually because of timing, randomness, or shared state.",
+        "example": "A test that depends on the current time and fails near midnight.",
+        "say": "test_export is flaky because it depends on dict order and the clock; make it deterministic with a fixed time and sorted output."
+      },
+      {
+        "term": "Rubber-duck debugging",
+        "means": "Explaining your code line by line, out loud or in writing, to find the bug yourself. Saying what each line should do often shows where it doesn't.",
+        "example": "Halfway through explaining \"then this loop visits every item\", you notice it starts at 1.",
+        "say": "Walk me through what this function does line by line, without fixing anything yet; I want to see where my reasoning breaks."
+      }
+    ]
+  },
+  {
+    "group": "Data and types",
+    "terms": [
+      {
+        "term": "Type",
+        "also": ["data type"],
+        "means": "The kind of a value, which decides what you can do with it: text, whole number, decimal, true or false, list, and so on.",
+        "example": "\"5\" is a string and 5 is an integer; \"5\" + 1 fails in Python and gives \"51\" in JavaScript.",
+        "say": "The form sends quantity as a string; convert it to an integer type at the boundary, before any maths."
+      },
+      {
+        "term": "Integer vs float",
+        "also": ["int", "float", "decimal"],
+        "means": "An integer is a whole number. A float is a number with a decimal part, stored approximately, so tiny errors can creep in.",
+        "example": "In Python 7 / 2 is 3.5 and 7 // 2 is 3; 0.1 + 0.2 is 0.30000000000000004.",
+        "say": "Store prices as an integer number of cents, not floats, so totals don't drift.",
+        "unit": "numbers"
+      },
+      {
+        "term": "Rounding",
+        "means": "Turning a number into a nearby simpler one. Languages differ on how they round halves, so state the rule you need.",
+        "example": "Python's round(2.5) is 2 (round half to even); JavaScript's Math.round(2.5) is 3.",
+        "say": "Round the average to two decimal places, rounding halves up, and only at display time, not in the stored value.",
+        "unit": "numbers"
+      },
+      {
+        "term": "Parse",
+        "means": "Reading text and turning it into structured data the program can use.",
+        "example": "int(\"42\") parses text into the number 42; a date parser turns \"2026-03-01\" into a date.",
+        "say": "Parse the CSV with the csv module rather than splitting on commas, since some fields contain quoted commas."
+      },
+      {
+        "term": "Serialize / JSON",
+        "also": ["serialise", "JSON", "stringify"],
+        "means": "Serializing turns data in memory into text or bytes you can save or send. JSON is the most common text format for it.",
+        "example": "json.dumps({\"id\": 1}) gives the string '{\"id\": 1}'; json.loads turns it back.",
+        "say": "Serialize the settings to JSON with sorted keys and 2-space indent, so the saved file diffs cleanly."
+      },
+      {
+        "term": "Encoding (UTF-8)",
+        "also": ["character encoding", "UTF-8"],
+        "means": "The rule for turning text into bytes and back. UTF-8 is the standard; reading bytes with the wrong encoding garbles accented letters.",
+        "example": "\"café\" saved as UTF-8 but read as Latin-1 shows up as \"cafÃ©\".",
+        "say": "Open both the input and output files with encoding=\"utf-8\" explicitly; names with accents are coming out garbled on Windows."
+      },
+      {
+        "term": "Truthy / falsy",
+        "means": "Values that count as true or false when used in a condition, even though they aren't the literal true or false.",
+        "example": "In Python 0, \"\", [] and None are falsy; in JavaScript \"0\" is truthy but 0 is falsy.",
+        "say": "Use \"if count is None\" instead of \"if not count\", because 0 is a valid count and is falsy."
+      }
+    ]
+  },
+  {
+    "group": "SQL",
+    "terms": [
+      {
+        "term": "Table",
+        "means": "A named grid of data in a database, where every row has the same set of columns.",
+        "example": "A customers table with columns id, name and city.",
+        "say": "Add an orders table with a foreign key to customers, instead of storing order details as text inside the customer row.",
+        "unit": "sql"
+      },
+      {
+        "term": "Row and column",
+        "also": ["record", "field"],
+        "means": "A row is one record, such as one customer. A column is one property that every row has, such as city.",
+        "example": "The row (3, 'Ana', 'Lisbon') has values for the id, name and city columns.",
+        "say": "Return one row per customer, with columns for name, order count and total spent.",
+        "unit": "sql"
+      },
+      {
+        "term": "Primary key",
+        "means": "The column (or columns) whose value uniquely identifies each row. No two rows can share it, and it can't be NULL.",
+        "example": "customers.id: customer 3 is always exactly one row.",
+        "say": "Use the email as a unique constraint, but keep a numeric id as the primary key in case people change their email.",
+        "unit": "sql"
+      },
+      {
+        "term": "Join (inner vs left)",
+        "also": ["JOIN", "INNER JOIN", "LEFT JOIN"],
+        "means": "A join combines rows from two tables that match on a column. An inner join keeps only rows with a match; a left join keeps every row from the left table, filling NULL where there's no match.",
+        "example": "customers LEFT JOIN orders also lists customers who have never ordered.",
+        "say": "Use a LEFT JOIN from customers to orders so customers with zero orders still appear, with a count of 0.",
+        "unit": "sql"
+      },
+      {
+        "term": "NULL",
+        "means": "SQL's marker for a missing or unknown value. It isn't zero or empty text, and comparing anything to NULL with = is never true.",
+        "example": "WHERE phone = NULL finds nothing; WHERE phone IS NULL works.",
+        "say": "Treat a NULL discount as 0 with COALESCE in the total, and filter missing emails with IS NULL.",
+        "unit": "sql"
+      },
+      {
+        "term": "GROUP BY / aggregate",
+        "also": ["aggregate function", "COUNT", "SUM", "AVG"],
+        "means": "GROUP BY collects rows that share a value into groups. An aggregate function such as COUNT, SUM or AVG then gives one result per group.",
+        "example": "SELECT city, COUNT(*) FROM customers GROUP BY city;",
+        "say": "Group orders by month and return the order count and total revenue for each, oldest month first.",
+        "unit": "sql"
+      },
+      {
+        "term": "Index",
+        "means": "An extra structure the database keeps on one or more columns so it can find matching rows without reading the whole table. It speeds up reads and slightly slows down writes.",
+        "example": "An index on orders.customer_id makes \"all orders for customer 3\" fast.",
+        "say": "This query filters on created_at and status and scans 2 million rows; would a composite index on (status, created_at) help?",
+        "unit": "sql"
+      }
+    ]
+  }
+]

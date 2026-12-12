@@ -1,0 +1,13 @@
+{
+  "title": "Is it prime?",
+  "mode": "write",
+  "prompt": "Return whether n is prime: a whole number above 1 that only 1 and itself divide evenly. Numbers below 2, negatives included, are not prime.",
+  "fn": "is_prime",
+  "tests": [
+    {"args":[-7],"expected":false},
+    {"args":[1],"expected":false},
+    {"args":[2],"expected":true},
+    {"args":[9],"expected":false},
+    {"args":[97],"expected":true}
+  ]
+}

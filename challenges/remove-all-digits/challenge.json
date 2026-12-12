@@ -1,0 +1,13 @@
+{
+  "title": "Remove the digits",
+  "mode": "write",
+  "prompt": "Return the string with every digit (0 to 9) removed. An empty string stays empty.",
+  "fn": "remove_all_digits",
+  "tests": [
+    {"args":["aaaa"],"expected":"aaaa"},
+    {"args":["a1b2c3"],"expected":"abc"},
+    {"args":["a 8"],"expected":"a "},
+    {"args":[""],"expected":""},
+    {"args":["123"],"expected":""}
+  ]
+}

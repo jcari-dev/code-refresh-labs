@@ -1,0 +1,15 @@
+{
+  "title": "Add up every number",
+  "mode": "fix",
+  "prompt": "sum_list should return the total of all the numbers in a list. The totals come out too small. Fix it.",
+  "fn": "sum_list",
+  "hint": "Count how many times the loop runs for a list of three numbers.",
+  "lesson": "The loop stopped one position early, so the last number was never added. A list of length n has positions 0 to n - 1, and the loop has to reach every one of them.",
+  "tests": [
+    {"args":[[1,2,3]],"expected":6},
+    {"args":[[5]],"expected":5},
+    {"args":[[]],"expected":0},
+    {"args":[[-2,4,-6]],"expected":-4},
+    {"args":[[10,20]],"expected":30}
+  ]
+}

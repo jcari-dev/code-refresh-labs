@@ -1,0 +1,10 @@
+{
+  "title": "Books not yet returned",
+  "mode": "fix",
+  "prompt": "This query should list the book and borrower for every loan that has not been returned yet (returned_on is empty), sorted by book. It returns no rows at all.",
+  "hint": "An empty value in SQL is NULL. What does comparing anything to NULL with = give back?",
+  "lesson": "NULL means unknown, so returned_on = NULL is never true, not even when returned_on is NULL, and every row was filtered out. Test for missing values with IS NULL or IS NOT NULL.",
+  "tests": [
+    {"args":[],"expected":[["Deep Water","Kofi"],["Night Train","Ava"],["Quiet Hills","Ines"]]}
+  ]
+}

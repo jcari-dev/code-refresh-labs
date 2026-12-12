@@ -1,0 +1,13 @@
+{
+  "title": "Count the vowels",
+  "mode": "write",
+  "prompt": "Return how many vowels (a, e, i, o, u, in either case) the string contains. An empty string has 0.",
+  "fn": "count_vowels",
+  "tests": [
+    {"args":[""],"expected":0},
+    {"args":["bcdfg"],"expected":0},
+    {"args":["hello"],"expected":2},
+    {"args":["AEIOU"],"expected":5},
+    {"args":["Programming"],"expected":3}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Count a character",
+  "mode": "write",
+  "prompt": "Return how many times the character x appears in the string s. If it never appears, or s is empty, return 0.",
+  "fn": "find_occurrences_of_x",
+  "tests": [
+    {"args":["aaa","a"],"expected":3},
+    {"args":["1111111","b"],"expected":0},
+    {"args":["901 \n82u738 d912n"," "],"expected":2},
+    {"args":["!!!@#","!"],"expected":3},
+    {"args":["","a"],"expected":0}
+  ]
+}

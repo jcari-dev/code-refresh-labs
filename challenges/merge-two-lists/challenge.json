@@ -1,0 +1,13 @@
+{
+  "title": "Join two lists",
+  "mode": "write",
+  "prompt": "Return a new list with the items of the first list followed by the items of the second. Either list may be empty.",
+  "fn": "merge_two_lists",
+  "tests": [
+    {"args":[[2,7,11,15],[1,2,3]],"expected":[2,7,11,15,1,2,3]},
+    {"args":[[3,2,4],[5,6]],"expected":[3,2,4,5,6]},
+    {"args":[[3,0],[]],"expected":[3,0]},
+    {"args":[[1],[2]],"expected":[1,2]},
+    {"args":[[],[]],"expected":[]}
+  ]
+}

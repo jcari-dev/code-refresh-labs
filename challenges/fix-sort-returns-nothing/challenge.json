@@ -1,0 +1,16 @@
+{
+  "title": "Sorted scores come back wrong",
+  "mode": "fix",
+  "prompt": "sort_scores should return the scores from lowest to highest, but what it returns is wrong. The problem is in one line.",
+  "fn": "sort_scores",
+  "hint": "Check what the sort call hands back, and how it compares two numbers.",
+  "lesson": "In Python, list.sort() sorts in place and returns None; return the list afterwards or use sorted(). In JavaScript, sort() with no compare function compares items as text, so 10 lands before 9; pass (a, b) => a - b.",
+  "tests": [
+    {"args":[[3,1,2]],"expected":[1,2,3]},
+    {"args":[[10,9,1]],"expected":[1,9,10]},
+    {"args":[[100,25,7]],"expected":[7,25,100]},
+    {"args":[[-1,-20,5]],"expected":[-20,-1,5]},
+    {"args":[[5]],"expected":[5]},
+    {"args":[[]],"expected":[]}
+  ]
+}

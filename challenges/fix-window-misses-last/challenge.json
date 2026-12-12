@@ -1,0 +1,16 @@
+{
+  "title": "Count stretches over a limit",
+  "mode": "fix",
+  "prompt": "count_windows_over should count how many stretches of k neighbouring numbers add up to more than limit. It never looks at the last stretch. Fix it.",
+  "fn": "count_windows_over",
+  "hint": "With 4 numbers and k = 2, the windows start at 0, 1 and 2. Which starts does the loop try?",
+  "lesson": "The loop stopped one start too early. A list of n items has n - k + 1 windows of size k, so the last start is n - k and the loop must include it.",
+  "tests": [
+    {"args":[[1,2,3,4],2,5],"expected":1},
+    {"args":[[4,0,4,0],2,3],"expected":3},
+    {"args":[[5,5,5],3,10],"expected":1},
+    {"args":[[-1,-2,-3],1,-2],"expected":1},
+    {"args":[[1,1],3,0],"expected":0},
+    {"args":[[],1,0],"expected":0}
+  ]
+}

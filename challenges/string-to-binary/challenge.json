@@ -1,0 +1,13 @@
+{
+  "title": "Text to binary",
+  "mode": "write",
+  "prompt": "Return each character's code as an 8-digit binary number, with the numbers separated by single spaces. An empty string stays empty.",
+  "fn": "string_to_binary",
+  "tests": [
+    {"args":[""],"expected":""},
+    {"args":["A"],"expected":"01000001"},
+    {"args":["Hi"],"expected":"01001000 01101001"},
+    {"args":["abc"],"expected":"01100001 01100010 01100011"},
+    {"args":["!"],"expected":"00100001"}
+  ]
+}

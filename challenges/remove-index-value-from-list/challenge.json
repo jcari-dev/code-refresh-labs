@@ -1,0 +1,16 @@
+{
+  "title": "Remove an item by position",
+  "mode": "write",
+  "prompt": "Return a copy of the list without the item at index. Negative indexes count from the end (-1 is the last item), and an index outside the list returns the list unchanged.",
+  "fn": "remove_index_value_from_list",
+  "tests": [
+    {"args":[[2,7,11,15],1],"expected":[2,11,15]},
+    {"args":[[3,2,4],4],"expected":[3,2,4]},
+    {"args":[[3,0],1],"expected":[3]},
+    {"args":[[1],0],"expected":[]},
+    {"args":[[1,2,3],-1],"expected":[1,2]},
+    {"args":[[1,2,3],-3],"expected":[2,3]},
+    {"args":[[1,2,3],-4],"expected":[1,2,3]},
+    {"args":[[],0],"expected":[]}
+  ]
+}

@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+/* `light:` styles apply only in the light theme, for the few colours a token can't cover. */
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+@theme {
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "SF Mono", Menlo, Consolas, monospace;
+  --animate-pop: pop 0.4s cubic-bezier(0.2, 1.4, 0.4, 1);
+
+  /*
+   * Colours are named by job, so one set of classes serves both themes:
+   * dark is the default here, and the light values below replace these when chosen.
+   * The base is plain gray with no tint; colour is kept for actions and results.
+   * Every text colour clears 7:1 on every surface it sits on, in both themes.
+   */
+
+  /* Surfaces */
+  --color-page: #121212;
+  --color-side: #0d0d0d; /* the map */
+  --color-panel: #1e1e1e; /* cards and panels */
+  --color-well: #2a2a2a; /* boxes inside panels */
+  --color-chip: #333333; /* inline code, badges, hover fills */
+  --color-code: #181818; /* the editor */
+  --color-code-line: #262626; /* the editor's current line */
+  --color-code-text: #e8e8e8; /* text on the editor, in both themes */
+
+  /* Lines */
+  --color-edge: #474747; /* panel borders */
+  --color-line: #575757; /* button and input borders */
+  --color-line-strong: #9c9c9c; /* hovered borders */
+
+  /* Text, strongest first */
+  --color-ink: #fafafa; /* headings */
+  --color-body: #ebebeb;
+  --color-soft: #dedede;
+  --color-muted: #c7c7c7;
+  --color-on-accent: #0b1a14; /* text on the green buttons, in both themes */
+
+  /* Meaning */
+  --color-good: #5ee9b5; /* passed, expected, links */
+  --color-bad: #ffccd3; /* failed, got */
+  --color-star: #ffd230;
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.2);
+
+  @keyframes pop {
+    from {
+      opacity: 0;
+      transform: scale(0.92);
+    }
+  }
+}
+
+:root {
+  color-scheme: dark;
+  background: var(--color-page);
+  color: var(--color-body);
+}
+
+/* Light theme: dark text on white, which reads best for small type. */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-page: #ffffff;
+  --color-side: #f7f7f7;
+  --color-panel: #ffffff;
+  --color-well: #f5f5f5;
+  --color-chip: #ebebeb;
+  --color-code: #1f1f1f; /* the editor stays dark */
+  --color-code-line: #2b2b2b;
+  --color-edge: #dddddd;
+  --color-line: #c2c2c2;
+  --color-line-strong: #8a8a8a;
+  --color-ink: #111111;
+  --color-body: #222222;
+  --color-soft: #333333;
+  --color-muted: #4a4a4a;
+  --color-good: #004d31;
+  --color-bad: #9b1036;
+  --color-star: #7c4100;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.05), 0 6px 16px rgb(0 0 0 / 0.06);
+}

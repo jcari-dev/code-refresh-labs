@@ -1,0 +1,13 @@
+{
+  "title": "List the divisors",
+  "mode": "write",
+  "prompt": "Return every positive divisor of n except n itself, smallest first. n is a positive whole number, so 1 returns [].",
+  "fn": "return_list_of_divisors",
+  "tests": [
+    {"args":[1],"expected":[]},
+    {"args":[2],"expected":[1]},
+    {"args":[13],"expected":[1]},
+    {"args":[16],"expected":[1,2,4,8]},
+    {"args":[28],"expected":[1,2,4,7,14]}
+  ]
+}

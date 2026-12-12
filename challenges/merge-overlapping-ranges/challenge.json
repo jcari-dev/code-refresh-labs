@@ -1,0 +1,15 @@
+{
+  "title": "Merge ranges that overlap",
+  "mode": "write",
+  "prompt": "Each range is [start, end]. Merge any ranges that overlap or touch (like [1, 3] and [3, 5]) and return the result sorted by start.",
+  "fn": "merge_ranges",
+  "hint": "Sort by start first. Then each range either extends the last merged range or starts a new one.",
+  "tests": [
+    {"args":[[[2,5],[4,9],[12,14]]],"expected":[[2,9],[12,14]]},
+    {"args":[[[5,7],[1,2]]],"expected":[[1,2],[5,7]]},
+    {"args":[[[1,3],[3,4]]],"expected":[[1,4]]},
+    {"args":[[[1,10],[2,3],[4,5]]],"expected":[[1,10]]},
+    {"args":[[[-4,-1],[0,2]]],"expected":[[-4,-1],[0,2]]},
+    {"args":[[]],"expected":[]}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "title": "The bug is in the helper",
+  "mode": "fix",
+  "prompt": "count_words should count how many times each word appears, ignoring upper and lower case. The test fails in main, but main looks fine. Check the helper file.",
+  "fn": "count_words",
+  "hint": "Look at what the helper does to the word, and what it hands back.",
+  "lesson": "The helper lowercased the word but returned the original. Strings never change in place: lower() gives you a new string, and you have to use it.",
+  "tests": [
+    {"args":["the cat and The dog"],"expected":{"the":2,"cat":1,"and":1,"dog":1}},
+    {"args":["Hi hi HI"],"expected":{"hi":3}},
+    {"args":[""],"expected":{}}
+  ]
+}

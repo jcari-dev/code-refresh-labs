@@ -1,0 +1,12 @@
+{
+  "title": "Two names, one list",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "b = a does not copy the list. Both names point at the same list, so adding through b shows up when you print a. To get a separate copy, use a.copy() in Python or [...a] in JavaScript and TypeScript.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["[1, 2, 3]", "[1, 2, 3, 4]", "[4]", "[4, 1, 2, 3]"], "answer": "[1, 2, 3, 4]"},
+    "javascript": {"choices": ["[1, 2, 3]", "[1, 2, 3, 4]", "[4]", "[4, 1, 2, 3]"], "answer": "[1, 2, 3, 4]"},
+    "typescript": {"choices": ["[1, 2, 3]", "[1, 2, 3, 4]", "[4]", "[4, 1, 2, 3]"], "answer": "[1, 2, 3, 4]"}
+  }
+}

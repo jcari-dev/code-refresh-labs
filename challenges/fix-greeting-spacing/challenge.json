@@ -1,0 +1,14 @@
+{
+  "title": "Greet someone by name",
+  "mode": "fix",
+  "prompt": "greet should return a greeting like \"Hello, Ana!\" for the name it gets. The words come out squashed together. Fix it.",
+  "fn": "greet",
+  "hint": "Compare the expected text with the result character by character, right after the comma.",
+  "lesson": "Joining strings adds nothing between them, not even a space. The space after the comma has to be part of the text itself.",
+  "tests": [
+    {"args":["Ana"],"expected":"Hello, Ana!"},
+    {"args":["Bo"],"expected":"Hello, Bo!"},
+    {"args":["Sam Lee"],"expected":"Hello, Sam Lee!"},
+    {"args":["world"],"expected":"Hello, world!"}
+  ]
+}

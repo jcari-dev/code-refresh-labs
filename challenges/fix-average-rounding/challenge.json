@@ -1,0 +1,15 @@
+{
+  "title": "Average of a list",
+  "mode": "fix",
+  "prompt": "average should return the mean of a non-empty list of numbers, decimals included. Some averages come out wrong. Fix it.",
+  "fn": "average",
+  "hint": "Work out the average of [1, 2] by hand and compare it with what the code returns.",
+  "lesson": "The division threw away the fraction. In Python, // is whole-number division (3 // 2 is 1) while / keeps the decimals; in JavaScript and TypeScript, Math.floor cut the result down to a whole number. Both round down, so -1.5 even becomes -2.",
+  "tests": [
+    {"args":[[1,2]],"expected":1.5},
+    {"args":[[4]],"expected":4},
+    {"args":[[1,2,3,4]],"expected":2.5},
+    {"args":[[-1,-2]],"expected":-1.5},
+    {"args":[[10,20,30]],"expected":20}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "title": "Sort by more than one column",
+  "mode": "write",
+  "prompt": "Return the name and score of every student, highest score first. When two students have the same score, list their names from A to Z.",
+  "hint": "ORDER BY takes several columns, separated by commas. DESC after a column sorts it from high to low.",
+  "tests": [
+    {"args":[],"expected":[["Ines",95],["Ben",88],["Omar",88],["Chloe",81],["Ava",72],["Dan",72],["Kofi",64]]}
+  ]
+}

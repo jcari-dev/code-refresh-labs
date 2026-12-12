@@ -1,0 +1,13 @@
+{
+  "title": "Add two lists item by item",
+  "mode": "write",
+  "prompt": "The two lists have the same length. Return a list where each item is the sum of the items at the same position in both. Two empty lists give an empty list.",
+  "fn": "sum_two_lists",
+  "tests": [
+    {"args":[[1,2],[3,4]],"expected":[4,6]},
+    {"args":[[0,0],[0,0]],"expected":[0,0]},
+    {"args":[[-1,2],[1,-2]],"expected":[0,0]},
+    {"args":[[5],[7]],"expected":[12]},
+    {"args":[[],[]],"expected":[]}
+  ]
+}

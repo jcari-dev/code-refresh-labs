@@ -1,0 +1,14 @@
+{
+  "title": "Add multiples of 3 or 5",
+  "mode": "write",
+  "prompt": "Return the sum of every whole number from 1 to n, inclusive, that is divisible by 3 or 5. If no number qualifies, including when n is 0 or negative, return 0.",
+  "fn": "sum_multiples",
+  "tests": [
+    {"args":[1],"expected":0},
+    {"args":[5],"expected":8},
+    {"args":[10],"expected":33},
+    {"args":[15],"expected":60},
+    {"args":[0],"expected":0},
+    {"args":[-5],"expected":0}
+  ]
+}

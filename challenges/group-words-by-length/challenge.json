@@ -1,0 +1,14 @@
+{
+  "title": "Group words by length",
+  "mode": "write",
+  "prompt": "Return a dictionary that maps each word length to the list of words with that length, keeping the words in their original order.",
+  "fn": "group_words_by_length",
+  "hint": "If the length isn't a key yet, start it with an empty list before adding the word.",
+  "tests": [
+    {"args":[["hi","cat","yo","dog","a"]],"expected":{"2":["hi","yo"],"3":["cat","dog"],"1":["a"]}},
+    {"args":[["one"]],"expected":{"3":["one"]}},
+    {"args":[["ab","ab"]],"expected":{"2":["ab","ab"]}},
+    {"args":[["","x"]],"expected":{"0":[""],"1":["x"]}},
+    {"args":[[]],"expected":{}}
+  ]
+}

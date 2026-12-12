@@ -1,0 +1,12 @@
+{
+  "title": "Front to back",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "Taking the first item out and adding it to the end moves everything one step left: a rotation.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["[1, 2, 3]", "[2, 3, 1]", "[3, 1, 2]", "[2, 3]"], "answer": "[2, 3, 1]"},
+    "javascript": {"choices": ["[1, 2, 3]", "[2, 3, 1]", "[3, 1, 2]", "[2, 3]"], "answer": "[2, 3, 1]"},
+    "typescript": {"choices": ["[1, 2, 3]", "[2, 3, 1]", "[3, 1, 2]", "[2, 3]"], "answer": "[2, 3, 1]"}
+  }
+}

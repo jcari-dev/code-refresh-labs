@@ -1,0 +1,16 @@
+{
+  "title": "Brackets left open",
+  "mode": "fix",
+  "prompt": "is_balanced should return true only when every bracket is closed by the same kind, in the right order. It says yes to some strings where a bracket is never closed.",
+  "fn": "is_balanced",
+  "hint": "Every closing bracket was checked. What is still on the stack when the loop ends?",
+  "lesson": "The function returned true without checking the stack after the loop, so unclosed brackets were ignored. The brackets only match if the stack is empty once the whole string has been read.",
+  "tests": [
+    {"args":["()[]{}"],"expected":true},
+    {"args":["(()"],"expected":false},
+    {"args":["{[()]}"],"expected":true},
+    {"args":["["],"expected":false},
+    {"args":[")("],"expected":false},
+    {"args":[""],"expected":true}
+  ]
+}

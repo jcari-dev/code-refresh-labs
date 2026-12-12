@@ -1,0 +1,13 @@
+{
+  "title": "Find two numbers that add to a target",
+  "mode": "write",
+  "prompt": "Return the positions [i, j], with i < j, of two items that add up to target, choosing the smallest i and then the smallest j. If no pair works, including for an empty list, return [-1, -1].",
+  "fn": "find_pair_for_target",
+  "tests": [
+    {"args":[[4,8,1,6],10],"expected":[0,3]},
+    {"args":[[5,1,9,2],11],"expected":[2,3]},
+    {"args":[[6,6],12],"expected":[0,1]},
+    {"args":[[1,2,3],7],"expected":[-1,-1]},
+    {"args":[[],0],"expected":[-1,-1]}
+  ]
+}

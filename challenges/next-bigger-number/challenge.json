@@ -1,0 +1,15 @@
+{
+  "title": "Next bigger number to the right",
+  "mode": "write",
+  "prompt": "For each number in the list, find the first number after it that is bigger. Return those in a list, using -1 where no bigger number follows.",
+  "fn": "next_bigger",
+  "hint": "Walk the list once and keep a stack of positions still waiting for a bigger number. Each new number answers every smaller one on top.",
+  "tests": [
+    {"args":[[2,1,3]],"expected":[3,3,-1]},
+    {"args":[[1,5,2,4]],"expected":[5,-1,4,-1]},
+    {"args":[[4,4,4]],"expected":[-1,-1,-1]},
+    {"args":[[-5,-2,-7,0]],"expected":[-2,0,0,-1]},
+    {"args":[[9]],"expected":[-1]},
+    {"args":[[]],"expected":[]}
+  ]
+}

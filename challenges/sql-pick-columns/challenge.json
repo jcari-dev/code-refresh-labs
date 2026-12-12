@@ -1,0 +1,9 @@
+{
+  "title": "Only the columns you need",
+  "mode": "write",
+  "prompt": "Return just the title and author of every book, sorted by title from A to Z.",
+  "hint": "List the columns you want after SELECT, separated by commas. ORDER BY title sorts the rows.",
+  "tests": [
+    {"args":[],"expected":[["Deep Water","Ana Ruiz"],["Garden Basics","Tom Hale"],["Night Train","Mia Chen"],["Paper Boats","Ana Ruiz"],["Quiet Hills","Leo Park"],["Small Kitchens","Sara Bell"]]}
+  ]
+}

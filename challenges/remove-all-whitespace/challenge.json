@@ -1,0 +1,14 @@
+{
+  "title": "Remove the spaces",
+  "mode": "write",
+  "prompt": "Return the string with every whitespace character (spaces, tabs and newlines) removed. An empty string stays empty.",
+  "fn": "remove_all_whitespace",
+  "tests": [
+    {"args":["aaaa "],"expected":"aaaa"},
+    {"args":[" abc"],"expected":"abc"},
+    {"args":["a 8"],"expected":"a8"},
+    {"args":[""],"expected":""},
+    {"args":[" 1 2 3 "],"expected":"123"},
+    {"args":["a\tb\nc"],"expected":"abc"}
+  ]
+}

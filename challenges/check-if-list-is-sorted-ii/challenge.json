@@ -1,0 +1,14 @@
+{
+  "title": "Which way is it sorted?",
+  "mode": "write",
+  "prompt": "Return 1 if the list is in ascending order, -1 if it is in descending order, and 0 if it is neither. Equal neighbours are allowed, and a list that fits both (empty, one item, or all equal) returns 1.",
+  "fn": "sorted_direction",
+  "tests": [
+    {"args":[[]],"expected":1},
+    {"args":[[5]],"expected":1},
+    {"args":[[1,1,1,1]],"expected":1},
+    {"args":[[-5,-2,0,0,3]],"expected":1},
+    {"args":[[9,7,7,2,-1]],"expected":-1},
+    {"args":[[3,2,4,1]],"expected":0}
+  ]
+}

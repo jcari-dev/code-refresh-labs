@@ -1,0 +1,15 @@
+{
+  "title": "Square root, rounded",
+  "mode": "write",
+  "prompt": "Return the square root of n rounded to 2 decimal places. A negative n returns -1.",
+  "fn": "return_square_root",
+  "tests": [
+    {"args":[7],"expected":2.65},
+    {"args":[200],"expected":14.14},
+    {"args":[-1],"expected":-1},
+    {"args":[340],"expected":18.44},
+    {"args":[273],"expected":16.52},
+    {"args":[0],"expected":0},
+    {"args":[16],"expected":4}
+  ]
+}

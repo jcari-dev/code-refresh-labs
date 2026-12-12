@@ -1,0 +1,15 @@
+{
+  "title": "Biggest total of k neighbours",
+  "mode": "write",
+  "prompt": "Return the largest sum of k numbers that sit next to each other in the list. If the list has fewer than k numbers, return None (null in JavaScript).",
+  "fn": "best_sum_of_k",
+  "hint": "Add up the first k, then slide: add the number that enters and subtract the one that leaves.",
+  "tests": [
+    {"args":[[2,1,5,1,3,2],3],"expected":9},
+    {"args":[[-1,-2,-3],2],"expected":-3},
+    {"args":[[3,-1,3,-1],2],"expected":2},
+    {"args":[[4],1],"expected":4},
+    {"args":[[1,2],3],"expected":null},
+    {"args":[[],1],"expected":null}
+  ]
+}

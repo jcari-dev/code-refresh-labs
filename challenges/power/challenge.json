@@ -1,0 +1,15 @@
+{
+  "title": "Raise to a power",
+  "mode": "write",
+  "prompt": "Return n raised to the power p. Anything to the power 0 is 1, and a negative p returns 0.",
+  "fn": "power",
+  "tests": [
+    {"args":[2,-1],"expected":0},
+    {"args":[2,0],"expected":1},
+    {"args":[2,10],"expected":1024},
+    {"args":[3,10],"expected":59049},
+    {"args":[12,5],"expected":248832},
+    {"args":[20,3],"expected":8000},
+    {"args":[-2,3],"expected":-8}
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Keep only the digits",
+  "mode": "predict",
+  "prompt": "What does this print?",
+  "lesson": "[a-zA-Z] matches one letter, lower case or upper case. Every letter is replaced with nothing, so the capital Y goes too and only the digits remain.",
+  "tests": [],
+  "predict": {
+    "python": {"choices": ["789", "xYz", "7Y89", "x7Y8z9"], "answer": "789"},
+    "javascript": {"choices": ["789", "xYz", "7Y89", "x7Y8z9"], "answer": "789"},
+    "typescript": {"choices": ["789", "xYz", "7Y89", "x7Y8z9"], "answer": "789"}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Swap one character for another",
+  "mode": "write",
+  "prompt": "Return the string with every occurrence of the character x replaced by y. If y is empty, each x is simply removed.",
+  "fn": "replace_x_with_y",
+  "tests": [
+    {"args":["aaa","a","b"],"expected":"bbb"},
+    {"args":["c b a"," ","_"],"expected":"c_b_a"},
+    {"args":["aaAa","A","a"],"expected":"aaaa"},
+    {"args":["a1!z","1",""],"expected":"a!z"},
+    {"args":[" \n"," ","\t"],"expected":"\t\n"}
+  ]
+}

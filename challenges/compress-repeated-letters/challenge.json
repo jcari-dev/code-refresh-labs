@@ -1,0 +1,13 @@
+{
+  "title": "Compress repeated letters",
+  "mode": "write",
+  "prompt": "Shorten the string by writing each run of the same character as the run's length followed by the character, so \"aaabbc\" becomes \"3a2b1c\". An empty string stays empty.",
+  "fn": "encode_by_length",
+  "tests": [
+    {"args":[""],"expected":""},
+    {"args":["a"],"expected":"1a"},
+    {"args":["aa"],"expected":"2a"},
+    {"args":["aaabbc"],"expected":"3a2b1c"},
+    {"args":["abcd"],"expected":"1a1b1c1d"}
+  ]
+}

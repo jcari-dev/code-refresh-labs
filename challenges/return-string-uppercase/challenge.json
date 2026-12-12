@@ -1,0 +1,13 @@
+{
+  "title": "Make it uppercase",
+  "mode": "write",
+  "prompt": "Return the string with every letter in uppercase. Digits, symbols and spaces stay as they are, and an empty string stays empty.",
+  "fn": "return_string_uppercase",
+  "tests": [
+    {"args":["a b"],"expected":"A B"},
+    {"args":["123"],"expected":"123"},
+    {"args":["AazZ"],"expected":"AAZZ"},
+    {"args":["!@#"],"expected":"!@#"},
+    {"args":[""],"expected":""}
+  ]
+}

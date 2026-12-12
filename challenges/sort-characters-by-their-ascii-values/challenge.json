@@ -1,0 +1,13 @@
+{
+  "title": "Sort the characters",
+  "mode": "write",
+  "prompt": "Return the string's characters sorted by character code, smallest first, so spaces and symbols come before letters and uppercase comes before lowercase. An empty string stays empty.",
+  "fn": "sort_characters_by_their_ascii_values",
+  "tests": [
+    {"args":[""],"expected":""},
+    {"args":["c b a"],"expected":"  abc"},
+    {"args":["aaAa"],"expected":"Aaaa"},
+    {"args":["a1!z"],"expected":"!1az"},
+    {"args":[" \n"],"expected":"\n "}
+  ]
+}

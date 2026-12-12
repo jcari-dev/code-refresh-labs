@@ -1,0 +1,9 @@
+{
+  "title": "Only the rows you want",
+  "mode": "write",
+  "prompt": "Return the name and price of every product that costs less than 5, cheapest first.",
+  "hint": "WHERE keeps the rows that match. ORDER BY sorts what's left.",
+  "tests": [
+    {"args":[],"expected":[["pencil",1.5],["notebook",3],["marker",4.25]]}
+  ]
+}

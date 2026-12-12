@@ -1,0 +1,15 @@
+{
+  "title": "Shortest stretch that reaches a total",
+  "mode": "write",
+  "prompt": "All numbers are positive. Return the length of the shortest run of neighbouring numbers whose sum is at least target, or 0 if no run gets there.",
+  "fn": "shortest_reaching_total",
+  "hint": "Grow the window until the sum reaches target, then shrink it from the left while it still does.",
+  "tests": [
+    {"args":[[1,4,2,6,1],8],"expected":2},
+    {"args":[[5,1,1,5],6],"expected":2},
+    {"args":[[1,2,3,4],10],"expected":4},
+    {"args":[[9],5],"expected":1},
+    {"args":[[1,1,1],5],"expected":0},
+    {"args":[[],3],"expected":0}
+  ]
+}
