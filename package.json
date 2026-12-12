@@ -1,5 +1,9 @@
 {
   "name": "code-refresh-labs",
+  "description": "Five-minute coding warm-ups in Python, JavaScript, TypeScript and SQL, right in the browser.",
+  "homepage": "https://coderefresh.dev/",
+  "repository": "github:jcari-dev/code-refresh-labs",
+  "bugs": "https://github.com/jcari-dev/code-refresh-labs/issues",
   "private": true,
   "type": "module",
   "scripts": {

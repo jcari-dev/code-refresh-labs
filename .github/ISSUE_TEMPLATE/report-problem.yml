@@ -1,0 +1,49 @@
+name: Report a problem
+description: A wrong test, an unclear prompt, or something on the site that doesn't work.
+title: "[Problem] "
+labels: ["bug"]
+
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page link, such as https://coderefresh.dev/#/challenge/reverse-string
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - Python
+        - JavaScript
+        - TypeScript
+        - SQL
+        - Not about code
+    validations:
+      required: true
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include the message or output you saw, and your code if it matters.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser (optional)
+      placeholder: "Android phone, Chrome"
+    validations:
+      required: false

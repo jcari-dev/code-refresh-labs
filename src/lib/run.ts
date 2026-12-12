@@ -1,3 +1,4 @@
+import { LANG_LABEL } from "./format.ts";
 import type { Lang, RunRequest, RunResult } from "../runners/types.ts";
 
 const TIME_LIMIT_MS = 5000;
@@ -44,8 +45,9 @@ async function runNow(req: RunRequest): Promise<RunResult> {
   try {
     await ready;
   } catch (e) {
+    // Stopping the worker means the next run starts a fresh one and downloads the runtime again.
     stop(req.lang, worker);
-    return failed(`Couldn't start ${req.lang}: ${(e as Error).message}`);
+    return failed(`Couldn't load ${LANG_LABEL[req.lang]}. Check the connection, then press Run to try again. (${(e as Error).message})`);
   }
   let timer = 0;
   const timeout = new Promise<RunResult>((resolve) => {

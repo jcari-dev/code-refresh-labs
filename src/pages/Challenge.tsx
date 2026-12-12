@@ -87,36 +87,56 @@ function Workspace({ c, langs, next }: { c: Info; langs: Lang[]; next?: Next }) 
   );
 }
 
-// Reference solutions are split out of the page; each one loads only when asked for after a solve.
-const references = import.meta.glob<string>("/challenges/*/*/main.solution.*", { query: "?raw", import: "default" });
+// Reference solutions are split out of the page; each file loads only when asked for after a solve.
+const references = import.meta.glob<string>("/challenges/*/*/*.solution.*", { query: "?raw", import: "default" });
 
-/** A challenge's reference solution. TypeScript falls back to the JavaScript one where it has none of its own. */
-function referenceFor(id: string, lang: Lang): { load: () => Promise<string>; note?: string } | undefined {
-  const own = references[`/challenges/${id}/${lang}/main.solution.${LANG_EXT[lang]}`];
-  if (own) return { load: own };
-  const js = lang === "typescript" ? references[`/challenges/${id}/javascript/main.solution.js`] : undefined;
-  return js && { load: js, note: "Written in JavaScript, which runs as TypeScript too." };
+interface RefFile {
+  /** The starter file it replaces, such as main.py or words.py. */
+  name: string;
+  load: () => Promise<string>;
+}
+
+/** A challenge's reference files, main first. TypeScript falls back to the JavaScript ones where it has none of its own. */
+function referenceFor(id: string, lang: Lang): { files: RefFile[]; note?: string } | undefined {
+  const filesOf = (l: Lang) =>
+    Object.entries(references)
+      .filter(([path]) => path.startsWith(`/challenges/${id}/${l}/`))
+      .map(([path, load]) => ({ name: path.slice(path.lastIndexOf("/") + 1).replace(".solution", ""), load }))
+      .sort((a, b) => Number(!a.name.startsWith("main.")) - Number(!b.name.startsWith("main.")));
+  const own = filesOf(lang);
+  if (own.length) return { files: own };
+  const js = lang === "typescript" ? filesOf("javascript") : [];
+  return js.length ? { files: js, note: "Written in JavaScript, which runs as TypeScript too." } : undefined;
 }
 
 /** Shows the reference solution on request, as one way to solve it rather than a score. */
 function Reference({ id, lang }: { id: string; lang: Lang }) {
-  const [code, setCode] = useState<string>();
+  const [files, setFiles] = useState<{ name: string; code: string }[]>();
   const [failed, setFailed] = useState(false);
   const ref = referenceFor(id, lang);
   if (!ref) return null;
   const load = () => {
-    if (code !== undefined) return;
+    if (files) return;
     setFailed(false);
-    ref.load().then(setCode, () => setFailed(true));
+    Promise.all(ref.files.map(async (f) => ({ name: f.name, code: await f.load() }))).then(setFiles, () => setFailed(true));
   };
+  const pre = "overflow-x-auto rounded-lg bg-code p-3 font-mono text-sm text-code-text";
   return (
     <details onToggle={(e) => e.currentTarget.open && load()} className="rounded-lg border border-edge bg-panel p-3">
       <summary className="cursor-pointer text-sm font-medium text-good">See one way to solve it</summary>
       {ref.note && <p className="mt-2 text-xs text-muted">{ref.note}</p>}
       {failed ? (
         <p className="mt-2 text-sm text-bad">Couldn't load it. Check the connection, then close and open this again.</p>
+      ) : files ? (
+        files.map((f) => (
+          <div key={f.name} className="mt-2">
+            {/* The name is shown when the answer isn't simply the main file, as when the fix is in a helper. */}
+            {(files.length > 1 || !f.name.startsWith("main.")) && <p className="mb-1 font-mono text-xs text-muted">{f.name}</p>}
+            <pre className={pre}>{f.code}</pre>
+          </div>
+        ))
       ) : (
-        <pre className="mt-2 overflow-x-auto rounded-lg bg-code p-3 font-mono text-sm text-code-text">{code ?? "Loading…"}</pre>
+        <pre className={`mt-2 ${pre}`}>Loading…</pre>
       )}
     </details>
   );

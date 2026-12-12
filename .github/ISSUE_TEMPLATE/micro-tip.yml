@@ -1,22 +1,20 @@
-name: "Contribute a Micro Tip"
-description: "Submit a micro tip for Code Refresh Labs."
-title: "[Micro Tip] "
+name: Suggest a tip
+description: Suggest a short tip for the home page.
+title: "[Tip] "
 labels: ["micro-tip"]
+
 body:
   - type: markdown
     attributes:
       value: |
-        ⚠️ **Content guidelines**
-
-        Please avoid religious, political, or other potentially controversial topics.
-        Tips that fall into these categories may not be adopted. Thanks for helping keep tips friendly and useful!
+        Tips are one or two sentences that teach something small and true. Please keep them friendly and leave out religion, politics and other heated topics.
 
   - type: textarea
     id: tip
     attributes:
-      label: Micro tip
-      description: Write one short tip. You can use backticks for inline code.
-      placeholder: "Example: `all([])` is True, `any([])` is False."
+      label: Tip
+      description: One short tip. Backticks mark inline code.
+      placeholder: "`all([])` is True, and `any([])` is False."
     validations:
       required: true
 
@@ -25,18 +23,17 @@ body:
     attributes:
       label: Category
       options:
-        - Fun
-        - General
         - Python
         - JavaScript
+        - General
+        - Fun
     validations:
       required: true
 
   - type: input
     id: author
     attributes:
-      label: Author (optional)
-      description: GitHub username, nickname, or leave blank for anonymous.
-      placeholder: "anonymous"
+      label: Credit (optional)
+      description: A GitHub username or nickname to credit, or leave it blank.
     validations:
       required: false

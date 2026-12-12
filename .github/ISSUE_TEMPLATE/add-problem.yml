@@ -1,7 +1,7 @@
-name: "Suggest a challenge"
-description: "Suggest a new five-minute challenge."
+name: Suggest a challenge
+description: Suggest a new five-minute challenge.
 title: "[Challenge] "
-labels: ["challenge"]
+labels: ["warmup"]
 assignees:
   - jcari-dev
 
@@ -10,7 +10,7 @@ body:
     attributes:
       value: |
         Write the idea in your own words; please don't copy problems from other practice sites.
-        The format is described in `challenges/README.md`.
+        The format is described in [challenges/README.md](https://github.com/jcari-dev/code-refresh-labs/blob/main/challenges/README.md).
 
   - type: dropdown
     id: mode
@@ -23,11 +23,39 @@ body:
     validations:
       required: true
 
-  - type: input
+  - type: dropdown
     id: unit
     attributes:
       label: Where it fits
-      description: "Which step of the path, e.g. Sliding window, SQL basics."
+      options:
+        - First steps
+        - Loops and counting
+        - Building new strings
+        - Working with lists
+        - Number basics
+        - Counting with dictionaries
+        - Two pointers
+        - Sliding window
+        - Running totals
+        - Stacks
+        - Binary search
+        - Recursion
+        - Sorting with a key
+        - SQL basics
+        - Something new
+    validations:
+      required: true
+
+  - type: dropdown
+    id: languages
+    attributes:
+      label: Languages
+      multiple: true
+      options:
+        - Python
+        - JavaScript
+        - TypeScript
+        - SQL
     validations:
       required: true
 
@@ -35,6 +63,16 @@ body:
     id: prompt
     attributes:
       label: The idea
-      description: "What the code should do, or what the bug is. A test case or two helps."
+      description: What the code should do, or what the bug is.
     validations:
       required: true
+
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test cases (optional)
+      description: A few inputs with the answer each should give. Edge cases help most.
+      placeholder: |
+        [2, 1, 5], 2 -> 6
+        [], 1 -> None
+      render: text

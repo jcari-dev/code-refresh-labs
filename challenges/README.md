@@ -8,7 +8,7 @@ challenges/
   reverse-string/
     challenge.json
     python/main.py               starter code people see
-    python/main.solution.py      reference solution, never shipped to the site
+    python/main.solution.py      reference solution, shown on the site after a solve
     javascript/main.js
     javascript/main.solution.js
     typescript/main.ts           TypeScript may skip its solution; the JavaScript one is reused
