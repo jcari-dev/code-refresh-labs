@@ -4,6 +4,7 @@
   "homepage": "https://coderefresh.dev/",
   "repository": "github:jcari-dev/code-refresh-labs",
   "bugs": "https://github.com/jcari-dev/code-refresh-labs/issues",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

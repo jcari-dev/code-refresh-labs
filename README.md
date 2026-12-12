@@ -6,7 +6,7 @@ Five-minute coding warm-ups you can finish. Write a function, fix a small bug, o
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/challenge-light.webp">
-  <img src="docs/challenge-dark.webp" width="1280" height="800" alt="A sliding-window challenge in Python. The prompt asks for the largest sum of k neighbouring numbers. The results panel reads 4 of 6 checks passed: two failing cases show their input, the expected answer in green and the returned answer in red, and each passing case sits on its own row with a tick.">
+  <img src="docs/challenge-dark.webp" alt="A sliding-window challenge in Python. The prompt asks for the largest sum of k neighbouring numbers. The results panel reads 4 of 6 checks passed: two failing cases show their input, the expected answer in green and the returned answer in red, and each passing case sits on its own row with a tick.">
 </picture>
 
 ## What's inside
@@ -18,22 +18,16 @@ Five-minute coding warm-ups you can finish. Write a function, fix a small bug, o
 - **Words.** A glossary of 63 programming terms in plain language, with examples of how to use each one to describe a problem precisely.
 - **Dark or light.** Dark by default; one click switches, and the choice is remembered.
 
-<table>
-  <tr>
-    <td width="68%">
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="docs/home-light.webp">
-        <img src="docs/home-dark.webp" alt="The home page: the heading Five-minute coding warm-ups, a Continue button, progress of 16 of 96 solved, and a sample fix-the-bug card. The map of all 14 steps runs down the left.">
-      </picture>
-    </td>
-    <td width="32%">
-      <picture>
-        <source media="(prefers-color-scheme: light)" srcset="docs/phone-light.webp">
-        <img src="docs/phone-dark.webp" alt="The same challenge on a phone in the light theme: the prompt, an example, a hint, the code editor and the Run button stack in one column.">
-      </picture>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="docs/home-light.webp">
+    <img src="docs/home-dark.webp" width="592" alt="The home page: the heading Five-minute coding warm-ups, a Continue button, progress of 16 of 96 solved, and a sample fix-the-bug card. The map of all 14 steps runs down the left.">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="docs/phone-light.webp">
+    <img src="docs/phone-dark.webp" width="171" alt="The same challenge on a phone: the prompt, an example, a hint, the code editor and the Run button stack in one column.">
+  </picture>
+</p>
 
 ## Easy to use
 
@@ -45,7 +39,7 @@ Five-minute coding warm-ups you can finish. Write a function, fix a small bug, o
 ## How it works
 
 - Code runs in a Web Worker per language with a five-second limit, so a loop that never ends can't freeze the page or block the next run.
-- Python runs on [Pyodide](https://pyodide.org/), SQL on [sql.js](https://sql.js.org/), and TypeScript is turned into JavaScript by [Sucrase](https://github.com/alangpierce/sucrase). Each loads only when a challenge needs it.
+- Python runs on [Pyodide](https://pyodide.org/), SQL on [sql.js](https://sql.js.org/), and TypeScript is turned into JavaScript by [Sucrase](https://github.com/alangpierce/sucrase). Each loads only when a challenge needs it; Pyodide comes from the jsDelivr CDN the first time Python runs.
 - The site is static: no server and no accounts. Progress, drafts and the theme are saved in the browser. Google Analytics counts visits; your code never leaves the browser.
 
 ## Run it locally
@@ -84,3 +78,7 @@ New challenges, fixes and tips are welcome. Open an issue with one of the templa
 ## Built with
 
 React 19, TypeScript, Vite, Tailwind CSS 4 and CodeMirror 6.
+
+## License
+
+[MIT](LICENSE). The challenges and their reference answers are covered too.
